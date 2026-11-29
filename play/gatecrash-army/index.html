@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+  <meta name="theme-color" content="#1f6fdc" />
+  <title>Gatecrash Army</title>
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <script type="module" crossorigin src="./assets/index-CDKbhuUM.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Btb-4pmD.css">
+</head>
+<body>
+  <div id="boot"><img src="img/logo.png" alt="" /><div class="bootBar"><div id="bootFill"></div></div></div>
+  <div id="app"></div>
+  <div id="vignette"></div>
+
+  <div id="hud" class="hidden">
+    <div class="top">
+      <div class="lvl" id="hudLevel">Level 1</div>
+      <div class="progress"><div id="progFill"></div></div>
+      <div class="coins" id="hudCoinBox"><span class="coin"></span><span id="hudCoins">0</span></div>
+      <button id="pauseBtn" aria-label="Pause"><i></i><i></i></button>
+    </div>
+    <div id="bossBar" class="hidden">
+      <div class="label" id="bossLabel" data-notr>BOSS</div>
+      <div class="bar"><div id="bossFill"></div></div>
+    </div>
+    <div id="bossIntro" class="hidden"><small>BOSS</small><b id="bossIntroName" data-notr></b></div>
+    <div id="weaponBadge" class="hidden"><span id="weaponName">SHOTGUN</span><b id="weaponLv" style="margin-left:6px;color:#ffd23f"></b><div class="wbar"><div id="weaponFill"></div></div></div>
+    <button id="officerBtn" class="hidden" aria-label="Officer ability"><span class="obRing"><img id="officerImg" src="img/ui/of_scout.webp" alt=""><b id="officerCd"></b></span><span id="officerName">Reinforcements</span></button>
+    <div id="combo"><b id="comboN">x5</b><span>COMBO</span></div>
+    <div id="squadCount">1</div>
+    <div id="levelBanner"><b id="lbTitle"></b><span id="lbSub"></span></div>
+    <div id="steerHint"><span class="hand">&#x1F446;</span>Drag to steer</div>
+    <div id="coach"></div>
+    <div id="perkStrip"></div>
+  </div>
+
+  <div id="floaters"></div>
+
+  <div id="menu" class="screen">
+    <div class="menuTop">
+      <div class="coins pill"><span class="coin"></span><b id="menuCoins">0</b></div>
+      <div class="menuTopRight">
+        <button id="btnShopTop" class="shopTop" aria-label="Shop"><img src="img/ui/everything.webp" alt=""><span>SHOP</span></button>
+        <button id="btnSettings" class="iconBtn" aria-label="Settings">&#x2699;</button>
+      </div>
+    </div>
+    <h1><img id="logo" src="img/logo.png" alt="Gatecrash Army" /></h1>
+    <div class="sub"><span id="menuTheme">Green Valley</span> &middot; Level <b id="menuLevel">1</b><button id="tierChip" class="tierChip hidden" aria-label="Hall of Fame"></button><button id="rankChip" class="rankChip hidden" aria-label="Season rank"></button></div>
+    <button id="playBtn" class="big">PLAY</button>
+    <div class="adRow"><button id="headStartBtn" class="adbtn">&#x25B6; Start with +10 soldiers</button><button id="coinRushBtn" class="adbtn gold">&#x25B6; 2x coins</button><button id="armedBtn" class="adbtn hidden">&#x25B6; Start armed: minigun for 12 s</button></div>
+    <div id="trialNote" class="trialNote"></div>
+    <div id="streakNote" class="trialNote"></div>
+    <div id="menuUnlock" class="unlockNote"></div>
+    <button id="launchDeal" class="launchDeal hidden"><b id="launchTitle">VIP LAUNCH DEAL</b><small id="launchTimer"></small></button>
+    <button id="featLine" class="featLine hidden"><img src="img/ui/everything.webp" alt=""><span id="featText"></span><em>&#x203A;</em></button>
+    <button id="dealLine" class="featLine dealLine hidden"><img src="img/ui/ic_crate.webp" alt=""><span><span id="dealText"></span><small class="dlSub">Today only: +1 Golden Key</small></span><b id="dealTimer" data-notr></b><em>&#x203A;</em></button>
+    <button id="vaultLine" class="featLine vaultLine hidden"><img src="img/ui/ic_crate.webp" alt=""><span><span id="vaultText"></span><i class="vaultBar"><i id="vaultFill"></i></i></span><em>&#x203A;</em></button>
+    <button id="starterLine" class="featLine starterLine hidden"><img src="img/ui/commander.webp" alt=""><span>Starter Pack: 3 looks + a crate</span><b id="starterPrice" data-notr></b><em>&#x203A;</em></button>
+    <button id="passStrip" class="passStrip"><img src="img/ui/warpass.webp" alt=""><span class="psText"><b>WAR PASS</b><small id="passSub">Season 1</small><span id="passRule" class="psRule hidden"><i id="passRuleIcon"></i><span id="passRuleName"></span></span><span class="psBar"><i id="passFill"></i></span></span><span class="psTier"><small>TIER</small><b id="passTier">0</b></span></button>
+    <button id="eventStrip" class="passStrip eventStrip hidden"><span class="evIco" id="eventIco">🎃</span><span class="psText"><b id="eventTitle">HALLOWEEN WEEK</b><small id="eventSub"></small><span class="psBar"><i id="eventFill"></i></span></span></button>
+    <div class="dailyRow">
+      <button id="btnChallenge" class="tile"><img class="ico" src="img/ui/ic_challenge.webp" alt=""><span>Challenge</span><small id="challengeSub"></small></button>
+      <button id="btnMissions" class="tile"><img class="ico" src="img/ui/ic_missions.webp" alt=""><span>Missions</span><small id="missionsSub"></small></button>
+      <button id="btnSpin" class="tile"><img class="ico" src="img/ui/ic_spin.webp" alt=""><span>Daily Spin</span><small id="spinSub"></small></button>
+      <button id="btnChest" class="tile"><img class="ico" src="img/ui/ic_chest.webp" alt=""><span>Chest</span><small id="chestSub"></small></button>
+      <button id="btnDaily" class="tile"><img class="ico" src="img/ui/ic_loot.webp" alt=""><span>Daily</span><small id="dailySub"></small></button>
+    </div>
+    <button id="btnModes" class="modesBtn"><img class="ico" src="img/ui/mode_frenzy.webp" alt=""><span><b>GAME MODES</b><small id="modesSub">Gate Frenzy &middot; Boss Rush &middot; Endless &middot; Zombies</small></span><em class="newTag">NEW</em></button>
+    <button id="btnOutpost" class="modesBtn outpostBtn"><img class="ico" src="img/ui/ic_crate.webp" alt=""><span><b>OUTPOST</b><small id="outpostSub">Build your base between runs</small></span></button>
+    <div class="shop" id="upgradesBox">
+      <div class="shopHead"><span>Upgrades</span></div>
+      <div id="upgrades" class="grid"></div>
+    </div>
+    <div class="menuRow">
+      <button id="btnSkins" class="tile wide"><img class="ico" src="img/ui/commander.webp" alt=""><span>Collection</span><small id="skinsSub"></small></button>
+      <button id="btnTrophies" class="tile wide"><img class="ico" src="img/ui/ic_trophy.webp" alt=""><span>Trophies</span><small id="trophiesSub"></small></button>
+      <button id="btnStore" class="tile wide"><img class="ico" src="img/ui/everything.webp" alt=""><span>Shop</span><small>Packs and deals</small></button>
+    </div>
+  </div>
+
+  <div id="end" class="screen hidden">
+    <div class="card">
+      <h2 id="endTitle"></h2><div id="endTier" class="tierChip hidden"></div>
+      <div id="endInfo"></div>
+      <div id="endOffer"></div>
+      <div id="endDoubles"></div>
+      <div id="endPerks"></div>
+      <div id="endStreak"></div>
+      <div id="endEasy"></div>
+      <div id="endUnlock" class="unlockNote"></div>
+    </div>
+    <div id="endUpsell"></div>
+    <div id="endActions" class="endActions">
+      <button id="endBtn" class="big"></button>
+      <button id="retryBoost" class="adbtn hidden">&#x25B6; Retry with +10 soldiers</button>
+      <button id="retryArmed" class="adbtn hidden">&#x25B6; Retry armed: minigun for 12 s</button>
+      <button id="menuBtn" class="ghost">Upgrades</button>
+    </div>
+  </div>
+
+  <div id="outpost" class="screen outpost hidden">
+    <div class="opTop">
+      <button id="opBack" class="iconBtn" aria-label="Back">&#x2039;</button>
+      <div class="opPills"><div class="pill coins"><span class="coin"></span><b id="opCoins">0</b></div><div class="pill scrapPill"><span class="scrapIco">&#x1F529;</span><b id="opScrap">0</b></div><div class="pill buildPill"><span>&#x1F477;</span><b id="opBuilders">1/1</b></div></div>
+    </div>
+    <div id="campLabels"></div>
+    <div class="opBottom">
+      <div id="opHint" class="opHint">Tap a building to upgrade it</div>
+      <button id="opChest" class="big small hidden">Open chest</button>
+      <button id="opExp" class="ghost small">Expeditions</button><button id="opStyle" class="ghost small">Camp style</button>
+    </div>
+  </div>
+
+  <div id="modal" class="modal hidden"><div id="modalCard" class="modalCard"></div></div>
+
+</body>
+</html>
