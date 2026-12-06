@@ -214,3 +214,13 @@ main{--acc:var(--acc-l)}
 .gcards span{padding:14px 16px 16px;font-weight:700;line-height:1.35}
 @media (prefers-reduced-motion:reduce){.gcards a{transition:none}.gcards a:hover{transform:none}}
 @media (max-width:340px){.brand b{display:none}}
+
+/* download box at the end of guides and comparison pages (2026-12-06) */
+.dlbox{display:grid;grid-template-columns:72px 1fr;gap:14px 18px;align-items:center;margin:6px 0 18px;padding:20px;border:2px solid var(--acc);border-radius:20px;background:var(--surface)}
+.dlbox img{width:72px;height:72px;border-radius:18px;background:#111;box-shadow:0 0 0 1px rgba(128,128,128,.38)}
+.dl-t b{display:block;font-family:var(--display);font-size:24px;font-weight:900;font-stretch:85%;text-transform:uppercase;line-height:1.05}
+.dl-t span{display:block;margin-top:4px;color:var(--muted);line-height:1.4}
+.dl-b{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px}
+.dl-a{flex:1 1 140px;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;border-radius:999px;background:var(--tb);color:var(--tf);font-weight:800;text-decoration:none}
+.dl-a:hover,.dl-a:focus-visible{filter:brightness(1.1);text-decoration:underline}
+@media (min-width:640px){.dlbox{grid-template-columns:72px 1fr auto}.dl-b{grid-column:auto;flex-wrap:nowrap}.dl-a{flex:0 0 auto}}
