@@ -70,7 +70,7 @@ a{color:inherit}
 .title{font-family:var(--display);font-variation-settings:"wdth" 62;font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:clamp(44px,15cqi,104px);line-height:.9;letter-spacing:-.005em;margin:18px 0 0;text-wrap:balance}
 .title .h1-tag{display:block;font-family:var(--text);font-variation-settings:normal;font-stretch:100%;font-weight:600;text-transform:none;letter-spacing:0;font-size:clamp(19px,2.2vw,26px);line-height:1.25;margin-top:16px;max-width:30ch}
 .pitch{font-size:clamp(18px,2vw,22px);font-weight:500;line-height:1.4;max-width:40ch;margin:20px 0 0}
-.free{margin:12px 0 0;font-size:14px;font-weight:600;letter-spacing:.01em}
+.free{margin:12px 0 0;font-size:14px;font-weight:600;letter-spacing:.01em}.rt{display:block;margin-top:4px;opacity:.9}
 .scene{margin:0 auto;width:min(100%,340px)}
 .scene img{display:block;width:100%;height:auto;filter:drop-shadow(0 30px 34px rgba(0,0,0,.35)) drop-shadow(0 8px 12px rgba(0,0,0,.2))}
 
