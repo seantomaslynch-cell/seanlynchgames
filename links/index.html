@@ -11,50 +11,82 @@
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://seanlynchgames.com/img/gridiron-hero.jpg">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<script>(function(){var u=navigator.userAgent||'',c=document.documentElement.classList;if(/iPhone|iPod|iPad/.test(u))c.add('ios');else if(/Android/.test(u))c.add('android')})();</script>
+<script>(function(){var u=navigator.userAgent||'',c=document.documentElement.classList;c.add('js');if(/iPhone|iPod|iPad/.test(u))c.add('ios');else if(/Android/.test(u))c.add('android')})();</script>
 <style>
 @font-face{font-family:"Archivo";font-weight:400 900;font-stretch:62% 125%;font-display:swap;src:url(/fonts/archivo-latin.woff2) format("woff2")}
 @font-face{font-family:"Hanken Grotesk";font-weight:400 700;font-display:swap;src:url(/fonts/hanken-latin.woff2) format("woff2")}
 :root{--bg:#0c0f12;--sf:#161b20;--ln:#262d33;--fg:#f1f3f2;--mu:#9aa4ad;--ac:#ffc21a;--ink:#101418;--d:"Archivo","Arial Narrow",Impact,sans-serif;--t:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 *{box-sizing:border-box}
-html{background:var(--bg)}
-body{margin:0;font:16px/1.5 var(--t);color:var(--fg);background:radial-gradient(120% 420px at 50% -60px,#ffc21a2e,#0000 70%) no-repeat,var(--bg);-webkit-font-smoothing:antialiased}
+html{background:var(--bg);scroll-behavior:smooth;scroll-padding-top:74px}
+body{margin:0;font:16px/1.5 var(--t);color:var(--fg);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
-main{max-width:560px;margin:0 auto;padding:max(28px,env(safe-area-inset-top)) 16px max(36px,env(safe-area-inset-bottom))}
-.top{text-align:center}
-.logo{width:88px;height:88px;border-radius:22px;display:block;margin:0 auto 14px;box-shadow:0 10px 30px #0008,0 0 0 1px #ffffff1a}
-h1{margin:0;font:900 clamp(30px,8.4vw,40px)/1 var(--d);font-stretch:78%;letter-spacing:.01em;text-transform:uppercase}
-.tag{margin:8px 0 0;font:800 clamp(19px,5vw,22px)/1.1 var(--d);font-stretch:85%;text-transform:uppercase;letter-spacing:.02em;color:var(--mu)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:600px;margin:0 auto;padding:0 14px}
+/* header */
+.top{position:relative;text-align:center;padding:max(30px,env(safe-area-inset-top)) 14px 18px;background:radial-gradient(90% 320px at 50% 0,#ffc21a33,#0000 70%)}
+.logo{width:84px;height:84px;border-radius:22px;display:block;margin:0 auto 14px;box-shadow:0 12px 34px #000a,0 0 0 1px #ffffff1f}
+h1{margin:0;font:900 clamp(32px,9vw,44px)/.95 var(--d);font-stretch:75%;letter-spacing:.005em;text-transform:uppercase}
+.tag{margin:8px 0 0;font:800 clamp(20px,5.4vw,24px)/1 var(--d);font-stretch:82%;text-transform:uppercase;letter-spacing:.02em;color:var(--mu)}
 .tag b{color:var(--ac)}
-.soc{display:flex;justify-content:center;gap:10px;margin:18px 0 26px}
-.soc a{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:999px;background:var(--sf);border:1px solid var(--ln);text-decoration:none;font-weight:600;font-size:14px}
+.soc{display:flex;justify-content:center;gap:8px;margin:18px 0 0;flex-wrap:wrap}
+.soc a{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:999px;background:var(--sf);border:1px solid var(--ln);text-decoration:none;font-weight:600;font-size:14px;transition:transform .15s,border-color .15s}
+.soc a:hover{border-color:#ffffff55}.soc a:active{transform:scale(.95)}
 .soc svg{width:18px;height:18px}
-.card{background:var(--sf);border:1px solid var(--ln);border-radius:22px;overflow:hidden;margin:0 0 18px}
-.hero{display:block;width:100%;height:auto;aspect-ratio:720/352;background:#0a0d10}
-.body{padding:0 16px 16px}
-.head{padding-top:14px}
-.ic{width:68px;height:68px;border-radius:17px;flex:none;box-shadow:0 0 0 3px var(--sf),0 8px 18px #0009;background:#0a0d10}
-.nm{min-width:0;padding-bottom:2px}
-.genre{display:inline-block;font:800 12px/1 var(--d);font-stretch:85%;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:var(--ac);padding:5px 8px 4px;border-radius:6px}
-h2{margin:8px 0 0;font:850 25px/1 var(--d);font-stretch:82%;text-transform:uppercase;letter-spacing:.01em}
-.line{margin:12px 0 0;color:#d9dee2;font-size:16px}
-.free{margin:8px 0 0;color:var(--mu);font-size:13px;font-weight:600}
-.free .rt{display:block;margin-top:2px;color:var(--fg)}
-.st{display:flex;gap:10px;margin:14px 0 0}
-.st a{flex:1;display:flex;align-items:center;justify-content:center;height:52px;border-radius:12px;background:#000;border:1px solid #ffffff38}
-.st img{height:34px;width:auto;display:block}
+/* sticky game rail */
+.rail{position:sticky;top:0;z-index:20;background:#0c0f12e6;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--ln)}
+.rail .r{position:relative;display:flex;gap:6px;max-width:600px;margin:0 auto;padding:9px 14px;overflow-x:auto;scrollbar-width:none}
+.rail .r::-webkit-scrollbar{display:none}
+.rail a{position:relative;z-index:1;flex:none;display:flex;align-items:center;gap:8px;padding:5px 12px 5px 5px;border-radius:999px;text-decoration:none;font:700 14px/1 var(--t);color:var(--mu);border:1px solid var(--ln);transition:color .2s,background .25s,border-color .25s}
+.rail img{width:32px;height:32px;border-radius:9px}
+.rail a.on{color:var(--ink);background:var(--ac);border-color:var(--ac)}
+/* game chapters */
+.ch{position:relative;overflow:hidden;margin:16px 10px 0;border-radius:28px;background:var(--cbg);color:var(--cfg);isolation:isolate;box-shadow:0 18px 40px #0007}
+.ch-ll{--cbg:#5b3fd9;--cfg:#fff;--tbg:rgba(255,255,255,.16)}
+.ch-hw{--cbg:#e9791a;--cfg:#101418;--tbg:rgba(16,20,24,.13)}
+.ch-gg{--cbg:#17804a;--cfg:#fff;--tbg:rgba(255,255,255,.16)}
+.ch-gc{--cbg:#2458e6;--cfg:#fff;--tbg:rgba(255,255,255,.16)}
+.ch::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 60% at 100% 0,#ffffff2e,#0000 60%),radial-gradient(90% 50% at 0 100%,#0000004d,#0000 70%)}
+.motif{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;color:var(--cfg);opacity:.14;fill:none;stroke:currentColor;stroke-width:2}
+.in{position:relative;max-width:600px;margin:0 auto;padding:22px 20px 22px}
+.lock{display:flex;align-items:center;gap:10px}
+.ai{width:56px;height:56px;border-radius:15px;box-shadow:0 6px 16px #0006,0 0 0 2px #ffffff40}
+.num{font:800 14px/1 var(--d);font-stretch:85%;letter-spacing:.06em;opacity:.8}
+.tg{font:800 13px/1 var(--d);font-stretch:85%;letter-spacing:.08em;text-transform:uppercase;padding:7px 11px 6px;border-radius:999px;background:var(--tbg);border:1px solid currentColor}
+.tt{margin:16px 0 0;font:900 clamp(40px,12vw,58px)/.9 var(--d);font-stretch:72%;text-transform:uppercase;letter-spacing:.005em;text-wrap:balance}
+.tt em{font-style:normal;display:block;opacity:.72}
+.pt{margin:12px 0 0;font-size:17px;line-height:1.45;max-width:34ch}
+.ph{margin:20px auto 0;width:min(60%,270px);perspective:900px}
+.ph img{display:block;width:100%;height:auto;filter:drop-shadow(0 24px 30px #0008);transform:rotate(-3deg);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.ch:nth-of-type(even) .ph img{transform:rotate(3deg)}
+.ph:hover img,.ph:active img{transform:rotate(0) scale(1.03)}
+.st{display:flex;gap:10px;margin:16px 0 0}
+.st a{flex:1;display:flex;align-items:center;justify-content:center;height:56px;border-radius:14px;background:#000;border:1px solid #ffffff4d;box-shadow:0 8px 18px #0005;transition:transform .15s}
+.st a:active{transform:scale(.96)}
+.st img{height:36px;width:auto;display:block}
 html.ios .st a[href*="play.google.com"],html.android .st a[href*="apple.com"]{display:none}
+.free{margin:12px 0 0;font-size:14px;font-weight:600;opacity:.9}
+.free .rt{display:block;margin-top:2px}
 html.android .free .rt{display:none}
-.more{display:inline-block;margin:12px 0 0;color:var(--mu);font-size:14px;font-weight:600;text-decoration:none}
-.more:hover,.more:focus{color:var(--fg)}
-.all{display:block;text-align:center;margin:26px 0 0;padding:16px;border-radius:14px;background:var(--ac);color:var(--ink);font:900 20px/1 var(--d);font-stretch:85%;text-transform:uppercase;letter-spacing:.02em;text-decoration:none}
-footer{margin-top:22px;text-align:center;color:var(--mu);font-size:12px;line-height:1.5}
-a:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.more{display:inline-block;margin:16px 0 0;font-weight:700;font-size:15px;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:1px}
+/* reveal on scroll (only when JS ran; content stays visible otherwise) */
+html.js .rv{opacity:0;transform:translateY(28px) scale(.98);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+html.js .rv.in-v{opacity:1;transform:none}
+html.js .rv .ph img{transform:translateY(40px) rotate(-8deg);transition:transform .9s cubic-bezier(.2,.8,.2,1) .1s}
+html.js .rv.in-v .ph img{transform:rotate(-3deg)}
+html.js .rv.in-v:nth-of-type(even) .ph img{transform:rotate(3deg)}
+html.js .rv.in-v .ph:hover img,html.js .rv.in-v .ph:active img{transform:rotate(0) scale(1.03)}
+/* footer */
+.all{display:block;text-align:center;margin:22px 10px 0;padding:18px;border-radius:18px;background:var(--ac);color:var(--ink);font:900 21px/1 var(--d);font-stretch:85%;text-transform:uppercase;letter-spacing:.02em;text-decoration:none;transition:transform .15s}
+.all:active{transform:scale(.97)}
+footer{margin:20px 0 0;padding:0 16px max(30px,env(safe-area-inset-bottom));text-align:center;color:var(--mu);font-size:12px;line-height:1.5}
+a:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+@media (min-width:700px){.ch{margin:20px auto 0;max-width:620px}.all{max-width:620px;margin:24px auto 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}html.js .rv,html.js .rv .ph img{opacity:1;transform:none;transition:none}.ph img,.st a,.soc a,.all{transition:none}}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Sean Lynch Games | Free games", "url": "https://seanlynchgames.com/links/", "description": "Free mobile games by one indie developer: Gridiron GM, LifeLine, Hardwood GM and Gatecrash Army.", "isPartOf": {"@id": "https://seanlynchgames.com/#org"}}</script>
 <script src="/js/a.js" defer></script>
-</head><body><main>
+</head><body>
 <header class="top">
-<img class="logo" src="/img/logo-192.webp" alt="Sean Lynch Games logo" width="88" height="88">
+<img class="logo" src="/img/logo-192.webp" alt="Sean Lynch Games logo" width="84" height="84">
 <h1>Sean Lynch Games</h1>
 <p class="tag">4 free games. <b>1 dev.</b></p>
 <nav class="soc" aria-label="Follow">
@@ -63,58 +95,90 @@ a:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
 <a href="https://discord.gg/RfzHaZznNZ" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-6.5L8 21v-4H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm4.5 5.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm5 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg>Discord</a>
 </nav>
 </header>
-
-<section class="card" id="gridiron-gm">
-<img class="hero" src="/img/gridiron-hero-720.webp" alt="" width="720" height="352">
-<div class="body"><div class="head"><div class="nm"><span class="genre">Football GM</span><h2>Gridiron GM</h2></div></div>
-<p class="line">Fourth and 3. Go for it, kick, or burn a timeout? Your call.</p>
-<div class="st">
-<a data-g="gi" data-i="6807910129" href="https://apps.apple.com/app/id6807910129?pt=129118166&ct=site_gi&mt=8" rel="noopener"><img src="/img/badges/app-store.svg" alt="Download Gridiron GM on the App Store" width="102" height="34"></a>
-<a data-g="gi" data-p="com.gridirongm.app" href="https://play.google.com/store/apps/details?id=com.gridirongm.app&referrer=utm_source%3Dsite%26utm_medium%3Dshorts%26utm_campaign%3Dgi" rel="noopener"><img src="/img/badges/google-play.webp" alt="Get Gridiron GM on Google Play" width="114" height="34"></a>
-</div>
-<p class="free">Free on iPhone and Android<span class="rt" data-asid="6807910129">&#9733; 4.6 on the App Store (17 ratings)</span></p>
-<a class="more" href="/gridiron-gm/">More about Gridiron GM &rarr;</a></div>
+<nav class="rail" aria-label="Jump to a game"><div class="r" id="rail"><a href="#gridiron-gm" data-for="gridiron-gm"><img src="/img/gridiron-gm-144.webp" alt="" width="36" height="36"><span>Gridiron GM</span></a><a href="#lifeline" data-for="lifeline"><img src="/img/lifeline-144.webp" alt="" width="36" height="36"><span>LifeLine</span></a><a href="#hardwood-gm" data-for="hardwood-gm"><img src="/img/hardwood-gm-144.webp" alt="" width="36" height="36"><span>Hardwood GM</span></a><a href="#gatecrash-army" data-for="gatecrash-army"><img src="/img/gatecrash-army-144.webp" alt="" width="36" height="36"><span>Gatecrash Army</span></a></div></nav>
+<main>
+<section class="ch ch-gg" id="gridiron-gm" aria-labelledby="h-gi">
+  <svg class="motif" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <path d="M100 0V800M200 0V800M300 0V800M400 0V800M500 0V800M600 0V800M700 0V800M800 0V800M900 0V800M1000 0V800M1100 0V800"/>
+    <path d="M90 150h20M90 250h20M90 350h20M90 450h20M90 550h20M90 650h20M290 150h20M290 250h20M290 350h20M290 450h20M290 550h20M290 650h20M490 150h20M490 250h20M490 350h20M490 450h20M490 550h20M490 650h20M690 150h20M690 250h20M690 350h20M690 450h20M690 550h20M690 650h20M890 150h20M890 250h20M890 350h20M890 450h20M890 550h20M890 650h20M1090 150h20M1090 250h20M1090 350h20M1090 450h20M1090 550h20M1090 650h20" stroke-width="3"/>
+  </svg>
+  <div class="in">
+    <div class="lock"><img class="ai" src="/img/gridiron-gm-144.webp" alt="" width="56" height="56"><span class="num">01 / 04</span><span class="tg">Football GM</span></div>
+    <h2 class="tt" id="h-gi"><span class="sr">Gridiron GM: </span>Fourth and 3. <em>Your call.</em></h2>
+    <p class="pt">Run a pro football team from the draft room to the title game.</p>
+    <div class="st">
+      <a data-g="gi" data-i="6807910129" href="https://apps.apple.com/app/id6807910129?pt=129118166&ct=site_gi&mt=8" rel="noopener"><img src="/img/badges/app-store.svg" alt="Download Gridiron GM on the App Store" width="120" height="40"></a>
+      <a data-g="gi" data-p="com.gridirongm.app" href="https://play.google.com/store/apps/details?id=com.gridirongm.app&referrer=utm_source%3Dsite%26utm_medium%3Dshorts%26utm_campaign%3Dgi" rel="noopener"><img src="/img/badges/google-play.webp" alt="Get Gridiron GM on Google Play" width="134" height="40"></a>
+    </div>
+    <p class="free">Free on iPhone and Android<span class="rt" data-asid="6807910129">&#9733; 4.6 on the App Store (18 ratings)</span></p>
+    <figure class="ph"><img src="/img/scenes/t-gg.webp" alt="Gridiron GM on a phone: the team office with a getting started checklist." width="532" height="1005" decoding="async" fetchpriority="high"></figure>
+    <a class="more" href="/gridiron-gm/">More about Gridiron GM <span aria-hidden="true">&rarr;</span></a>
+  </div>
 </section>
-
-<section class="card" id="lifeline">
-<img class="hero" src="/img/lifeline-hero-720.webp" alt="" width="720" height="352" loading="lazy">
-<div class="body"><div class="head"><div class="nm"><span class="genre">Life sim</span><h2>LifeLine</h2></div></div>
-<p class="line">A life, one year at a time. See how far it goes.</p>
-<div class="st">
-<a data-g="ll" data-i="6806907577" href="https://apps.apple.com/app/id6806907577?pt=129118166&ct=site_ll&mt=8" rel="noopener"><img src="/img/badges/app-store.svg" alt="Download LifeLine on the App Store" width="102" height="34" loading="lazy"></a>
-<a data-g="ll" data-p="com.lifelinesimulator.game" href="https://play.google.com/store/apps/details?id=com.lifelinesimulator.game&referrer=utm_source%3Dsite%26utm_medium%3Dshorts%26utm_campaign%3Dll" rel="noopener"><img src="/img/badges/google-play.webp" alt="Get LifeLine on Google Play" width="114" height="34" loading="lazy"></a>
-</div>
-<p class="free">Free on iPhone and Android<span class="rt" data-asid="6806907577">&#9733; 4.2 on the App Store (20 ratings)</span></p>
-<a class="more" href="/lifeline/">More about LifeLine &rarr;</a></div>
+<section class="ch ch-ll" id="lifeline" aria-labelledby="h-ll">
+  <svg class="motif" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <defs>
+      <pattern id="li-ticks" width="40" height="60" patternUnits="userSpaceOnUse"><path d="M20 0V20"/></pattern>
+      <pattern id="li-ticks2" width="200" height="80" patternUnits="userSpaceOnUse"><path d="M20 0V50" stroke-width="4"/></pattern>
+    </defs>
+    <path d="M0 700H1200"/>
+    <rect x="0" y="700" width="1200" height="60" fill="url(#li-ticks)" stroke="none" style="stroke:currentColor"/>
+    <rect x="0" y="700" width="1200" height="80" fill="url(#li-ticks2)" stroke="none" style="stroke:currentColor"/>
+  </svg>
+  <div class="in">
+    <div class="lock"><img class="ai" src="/img/lifeline-144.webp" alt="" width="56" height="56" loading="lazy"><span class="num">02 / 04</span><span class="tg">Life sim</span></div>
+    <h2 class="tt" id="h-ll"><span class="sr">LifeLine: </span>One life. <em>Every choice.</em></h2>
+    <p class="pt">Live a whole life, one year at a time. See how far it goes.</p>
+    <div class="st">
+      <a data-g="ll" data-i="6806907577" href="https://apps.apple.com/app/id6806907577?pt=129118166&ct=site_ll&mt=8" rel="noopener"><img src="/img/badges/app-store.svg" alt="Download LifeLine on the App Store" width="120" height="40" loading="lazy"></a>
+      <a data-g="ll" data-p="com.lifelinesimulator.game" href="https://play.google.com/store/apps/details?id=com.lifelinesimulator.game&referrer=utm_source%3Dsite%26utm_medium%3Dshorts%26utm_campaign%3Dll" rel="noopener"><img src="/img/badges/google-play.webp" alt="Get LifeLine on Google Play" width="134" height="40" loading="lazy"></a>
+    </div>
+    <p class="free">Free on iPhone and Android<span class="rt" data-asid="6806907577">&#9733; 4.2 on the App Store (20 ratings)</span></p>
+    <figure class="ph"><img src="/img/scenes/t-ll.webp" alt="LifeLine on a phone: a character profile with life stats and the Age button." width="536" height="996" decoding="async" loading="lazy"></figure>
+    <a class="more" href="/lifeline/">More about LifeLine <span aria-hidden="true">&rarr;</span></a>
+  </div>
 </section>
-
-<section class="card" id="hardwood-gm">
-<img class="hero" src="/img/hardwood-hero-720.webp" alt="" width="720" height="352" loading="lazy">
-<div class="body"><div class="head"><div class="nm"><span class="genre">Basketball GM</span><h2>Hardwood GM</h2></div></div>
-<p class="line">You do not play the games. You sit in the chair above them.</p>
-<div class="st">
-<a data-g="hw" data-i="6807935019" href="https://apps.apple.com/app/id6807935019?pt=129118166&ct=site_hw&mt=8" rel="noopener"><img src="/img/badges/app-store.svg" alt="Download Hardwood GM on the App Store" width="102" height="34" loading="lazy"></a>
-<a data-g="hw" data-p="com.hardwoodgm.app" href="https://play.google.com/store/apps/details?id=com.hardwoodgm.app&referrer=utm_source%3Dsite%26utm_medium%3Dshorts%26utm_campaign%3Dhw" rel="noopener"><img src="/img/badges/google-play.webp" alt="Get Hardwood GM on Google Play" width="114" height="34" loading="lazy"></a>
-</div>
-<p class="free">Free on iPhone and Android<span class="rt" data-asid="6807935019">&#9733; 4.7 on the App Store (18 ratings)</span></p>
-<a class="more" href="/hardwood-gm/">More about Hardwood GM &rarr;</a></div>
+<section class="ch ch-hw" id="hardwood-gm" aria-labelledby="h-hw">
+  <svg class="motif" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <circle cx="1000" cy="400" r="120"/><circle cx="1000" cy="400" r="300"/>
+    <path d="M1200 60H830A420 420 0 0 0 830 740H1200"/>
+    <rect x="860" y="270" width="340" height="260"/>
+    <circle cx="-40" cy="400" r="260"/><path d="M220 0V800"/>
+  </svg>
+  <div class="in">
+    <div class="lock"><img class="ai" src="/img/hardwood-gm-144.webp" alt="" width="56" height="56" loading="lazy"><span class="num">03 / 04</span><span class="tg">Basketball GM</span></div>
+    <h2 class="tt" id="h-hw"><span class="sr">Hardwood GM: </span>Build a <em>dynasty.</em></h2>
+    <p class="pt">Draft, trade and sign your way to a basketball title. You sit in the chair above the games.</p>
+    <div class="st">
+      <a data-g="hw" data-i="6807935019" href="https://apps.apple.com/app/id6807935019?pt=129118166&ct=site_hw&mt=8" rel="noopener"><img src="/img/badges/app-store.svg" alt="Download Hardwood GM on the App Store" width="120" height="40" loading="lazy"></a>
+      <a data-g="hw" data-p="com.hardwoodgm.app" href="https://play.google.com/store/apps/details?id=com.hardwoodgm.app&referrer=utm_source%3Dsite%26utm_medium%3Dshorts%26utm_campaign%3Dhw" rel="noopener"><img src="/img/badges/google-play.webp" alt="Get Hardwood GM on Google Play" width="134" height="40" loading="lazy"></a>
+    </div>
+    <p class="free">Free on iPhone and Android<span class="rt" data-asid="6807935019">&#9733; 4.7 on the App Store (18 ratings)</span></p>
+    <figure class="ph"><img src="/img/scenes/t-hw.webp" alt="Hardwood GM on a phone: a live game with score, court view and play-by-play." width="515" height="971" decoding="async" loading="lazy"></figure>
+    <a class="more" href="/hardwood-gm/">More about Hardwood GM <span aria-hidden="true">&rarr;</span></a>
+  </div>
 </section>
-
-<section class="card" id="gatecrash-army">
-<img class="hero" src="/img/gatecrash-hero-720.webp" alt="" width="720" height="352" loading="lazy">
-<div class="body"><div class="head"><div class="nm"><span class="genre">Army runner</span><h2>Gatecrash Army</h2></div></div>
-<p class="line">Pick the right gate, grow your squad, take down the giant boss.</p>
-<div class="st">
-<a data-g="gc" data-i="6814354738" href="https://apps.apple.com/app/id6814354738?pt=129118166&ct=site_gc&mt=8" rel="noopener"><img src="/img/badges/app-store.svg" alt="Download Gatecrash Army on the App Store" width="102" height="34" loading="lazy"></a>
-<a data-g="gc" data-p="com.seanlynch.gatecrasharmy" href="https://play.google.com/store/apps/details?id=com.seanlynch.gatecrasharmy&referrer=utm_source%3Dsite%26utm_medium%3Dshorts%26utm_campaign%3Dgc" rel="noopener"><img src="/img/badges/google-play.webp" alt="Get Gatecrash Army on Google Play" width="114" height="34" loading="lazy"></a>
-</div>
-<p class="free">Free on iPhone and Android</p>
-<a class="more" href="/gatecrash-army/">More about Gatecrash Army &rarr;</a></div>
+<section class="ch ch-gc" id="gatecrash-army" aria-labelledby="h-gc">
+  <svg class="motif" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <defs><pattern id="ga-chev" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M20 30L60 60L100 30M20 75L60 105L100 75" stroke-width="3"/></pattern></defs>
+    <rect width="1200" height="800" fill="url(#ga-chev)" stroke="none" style="stroke:currentColor"/>
+  </svg>
+  <div class="in">
+    <div class="lock"><img class="ai" src="/img/gatecrash-army-144.webp" alt="" width="56" height="56" loading="lazy"><span class="num">04 / 04</span><span class="tg">Army runner</span></div>
+    <h2 class="tt" id="h-gc"><span class="sr">Gatecrash Army: </span>Grow the army. <em>Smash the boss.</em></h2>
+    <p class="pt">Pick the right gate, grow your squad, take down the giant boss.</p>
+    <div class="st">
+      <a data-g="gc" data-i="6814354738" href="https://apps.apple.com/app/id6814354738?pt=129118166&ct=site_gc&mt=8" rel="noopener"><img src="/img/badges/app-store.svg" alt="Download Gatecrash Army on the App Store" width="120" height="40" loading="lazy"></a>
+      <a data-g="gc" data-p="com.seanlynch.gatecrasharmy" href="https://play.google.com/store/apps/details?id=com.seanlynch.gatecrasharmy&referrer=utm_source%3Dsite%26utm_medium%3Dshorts%26utm_campaign%3Dgc" rel="noopener"><img src="/img/badges/google-play.webp" alt="Get Gatecrash Army on Google Play" width="134" height="40" loading="lazy"></a>
+    </div>
+    <p class="free">Free on iPhone and Android</p>
+    <figure class="ph"><img src="/img/scenes/t-gc.webp" alt="Gatecrash Army on a phone: a crowd of soldiers running toward the gates." width="600" height="873" decoding="async" loading="lazy"></figure>
+    <a class="more" href="/gatecrash-army/">More about Gatecrash Army <span aria-hidden="true">&rarr;</span></a>
+  </div>
 </section>
-
 <a class="all" href="/">See all games and guides</a>
-<footer>Made by one indie developer.<br>Google Play is a trademark of Google LLC. App Store is a service mark of Apple Inc.</footer>
 </main>
+<footer>Made by one indie developer.<br>Google Play is a trademark of Google LLC. App Store is a service mark of Apple Inc.</footer>
 <script>
 // ?src=yt|ig|fb|tt tags the store links for attribution. Anything else keeps the default "site".
 (function(){try{var s=new URLSearchParams(location.search).get("src");
@@ -123,5 +187,20 @@ var l=document.querySelectorAll("a[data-g]");
 for(var k=0;k<l.length;k++){var a=l[k],g=a.getAttribute("data-g"),i=a.getAttribute("data-i"),p=a.getAttribute("data-p");
 if(i)a.href="https://apps.apple.com/app/id"+i+"?pt=129118166&ct="+s+"_"+g+"&mt=8";
 else if(p)a.href="https://play.google.com/store/apps/details?id="+p+"&referrer=utm_source%3D"+s+"%26utm_medium%3Dshorts%26utm_campaign%3D"+g}}catch(e){}})();
+// Reveal panels and light up the rail chip for the game on screen. No requestAnimationFrame (it can hang in in-app webviews).
+(function(){var cs=[].slice.call(document.querySelectorAll('.ch')),rail=document.getElementById('rail'),
+links=[].slice.call(rail.querySelectorAll('a')),cur='';
+function on(id){if(id===cur)return;cur=id;links.forEach(function(a){var m=a.getAttribute('data-for')===id;a.classList.toggle('on',m);
+if(m){try{rail.scrollTo({left:a.offsetLeft-14,behavior:'smooth'})}catch(e){rail.scrollLeft=a.offsetLeft-14}}})}
+if(!('IntersectionObserver' in window)){document.documentElement.classList.remove('js');return}
+cs.forEach(function(c){c.classList.add('rv')});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in-v');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+cs.forEach(function(c){io.observe(c)});
+function pick(){var mid=innerHeight*.45,best='';cs.forEach(function(c){var r=c.getBoundingClientRect();if(r.top<=mid&&r.bottom>mid)best=c.id});
+if(best)on(best);else if(cs[0]&&cs[0].getBoundingClientRect().top>mid)on('')}
+links.forEach(function(a){a.addEventListener('click',function(ev){var t=document.getElementById(a.getAttribute('data-for'));if(!t)return;ev.preventDefault();
+var y=t.offsetTop-rail.parentNode.offsetHeight-10;try{scrollTo({top:y,behavior:'smooth'})}catch(e){scrollTo(0,y)}})});
+addEventListener('scroll',pick,{passive:true});addEventListener('resize',pick);pick();
+setTimeout(function(){if(!document.querySelector('.ch.in-v'))cs.forEach(function(c){c.classList.add('in-v')})},3000);})();
 </script>
 </body></html>
