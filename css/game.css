@@ -195,6 +195,7 @@ main{--acc:var(--acc-l)}
 .gl a,.sec .wrap>p a,.chip a{color:inherit;text-underline-offset:3px;font-weight:700}
 @media (min-width:900px){.sec.wide>.wrap{display:block}.sec.wide>.wrap>h1{position:static;margin:6px 0 18px;max-width:22ch}}
 .sec .wrap>p a{white-space:nowrap}
+.sec .wrap>p.gl-p a{white-space:normal}
 .band p a{white-space:nowrap;color:inherit;font-weight:700;text-underline-offset:3px}
 
 /* guides index: grouped card grid (2026-12-01) */
