@@ -63,6 +63,7 @@ a{color:inherit}
 .ch-de .motif{color:#3ee08a;opacity:.16}
 .ch-de .appicon{background:#0d1a13;box-shadow:0 6px 18px rgba(0,0,0,.4),inset 0 0 0 1px rgba(62,224,138,.3)}
 .ch-de .tag{color:#3ee08a}
+.ch-pd{--cbg:#0f766e;--cfg:#ffffff}
 .lockup{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px}
 .eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
 .tag{border:2px solid currentColor;border-radius:99px;padding:3px 12px}
