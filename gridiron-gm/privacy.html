@@ -218,10 +218,10 @@
 <div class="wrap">
   <header>
     <h1 class="wordmark" style="margin:0">Gridiron<br><span>GM</span></h1>
-    <div class="meta">PRIVACY POLICY<br>EFFECTIVE 10 DEC 2026</div>
+    <div class="meta">PRIVACY POLICY<br>EFFECTIVE 18 Dec 2026</div>
   </header>
 
-  <p class="lede">Gridiron GM is a football front‑office simulation. This page explains, in plain terms, what the app does and does not do with your data. The honest answer is: almost nothing.</p>
+  <p class="lede">Gridiron GM is a football front‑office simulation. This page explains, in plain terms, what the app does and does not do with your data. The short answer is: very little, and none of it is sold.</p>
 
   <div class="board">
     <div class="cell">
@@ -230,11 +230,11 @@
     </div>
     <div class="cell">
       <div class="k">Your save data</div>
-      <div class="v"><span class="tag"><span class="dot ok"></span>On device</span></div>
+      <div class="v"><span class="tag"><span class="dot ok"></span>On your device</span></div>
     </div>
     <div class="cell">
       <div class="k">Analytics</div>
-      <div class="v"><span class="tag"><span class="dot no"></span>None</span></div>
+      <div class="v"><span class="tag"><span class="dot ok"></span>Anonymous, optional</span></div>
     </div>
     <div class="cell">
       <div class="k">Ad tracking</div>
@@ -248,14 +248,17 @@
 
   <section>
     <h2>What the app itself collects</h2>
-    <div class="h2-sub">Nothing</div>
-    <p>Gridiron GM makes no network calls of its own. Your career (your team, roster, cap sheet, draft history, every season you've played) is a save file that lives only on your device. There is no account, no login, no server we operate, and no way for us to see your save even if we wanted to.</p>
+    <div class="h2-sub">No name, email or sign-up required</div>
+    <p>Your career (your team, roster, cap sheet, draft history, every season you've played) is a save file on your device. There is no login and we never ask for an email address. On iPhone and iPad a copy can be kept in your own iCloud account so you can carry on after a new phone; we cannot see it.</p>
+    <p><strong>Anonymous usage stats.</strong> The app sends events such as "career started" or "shop opened" to PostHog, our analytics service, with a random ID made by the app, the app version, platform and language, and a few game settings or counts. It does not send your name, your save, anything you typed or your advertising identifier, and location lookup is turned off. On iPhone, if you installed from an Apple Search Ad, we also record once which of our ads it was. You can turn this off in the game's Settings ("Share anonymous usage stats").</p>
+    <p><strong>Online leaderboards.</strong> If you play a ranked season (Weekly Ranked, Challenge of the Month or the Season League), your result is posted to a public leaderboard: the manager name you typed, your club, record, score and point difference, a few details of the challenge or roster, and an anonymous account number. The boards are stored with Supabase. Other players can see the name, so do not use your real name if you do not want it shown. Email us and we will remove your entry.</p>
+    <p><strong>Other connections.</strong> The app reads a small file from seanlynchgames.com to see whether an update is out. Game Center (Apple) and Play Games (Google) receive your achievements and scores under your account with them, if you are signed in. On Android the app reads the Google Play install referrer on your device to welcome invited players; it is not sent anywhere.</p>
   </section>
 
   <section>
-    <h2>What the two SDKs collect</h2>
+    <h2>What the outside services collect</h2>
     <div class="h2-sub">Third-party, optional, disclosed here</div>
-    <p>The app uses these outside services, only for the two things this kind of game reasonably needs: showing an optional rewarded advert, and processing an optional purchase. Neither can see your game.</p>
+    <p>The app uses these outside services, for the two things this kind of game reasonably needs: showing an optional rewarded advert, and processing an optional purchase. Neither can see your game.</p>
     <div class="sdk-table">
       <div class="sdk-row">
         <div class="name">Google AdMob</div>
@@ -270,8 +273,16 @@
         <div class="what">A third advertiser that can fill the same optional reward video, through Google AdMob. Liftoff may collect device information, an approximate location from your IP address and, only if you allow tracking, your advertising identifier, to serve and measure that advert. <a href="https://liftoff.ai/privacy-policy/">Liftoff's privacy policy</a>.</div>
       </div>
       <div class="sdk-row">
+        <div class="name">AppLovin</div>
+        <div class="what">Another advertiser that can fill the same optional reward video, through Google AdMob. AppLovin may collect device information, an approximate location from your IP address, how you interact with the advert, crash and performance data and, only if you allow tracking, your advertising identifier. For more information about AppLovin's collection and use of your information visit: <a href="https://legal.applovin.com/privacy/">https://legal.applovin.com/privacy/</a>.</div>
+      </div>
+      <div class="sdk-row">
+        <div class="name">Meta Audience Network</div>
+        <div class="what">Another advertiser that can fill the same optional reward video, through Google AdMob. Meta may collect device information, an approximate location from your IP address, how you interact with the advert and, only if you allow tracking, your advertising identifier. <a href="https://www.facebook.com/privacy/policy/">Meta's privacy policy</a>.</div>
+      </div>
+      <div class="sdk-row">
         <div class="name">RevenueCat</div>
-        <div class="what">Processes optional in‑app purchases (token packs, Token Boost, Front Office Pass) through Apple's App Store. It sees a purchase receipt and an anonymous device identifier, no name, email, or payment details pass through Gridiron GM.</div>
+        <div class="what">Processes optional in‑app purchases (token packs, Token Boost, Front Office Pass) through Apple's App Store or Google Play. It sees a purchase receipt and an anonymous device identifier, no name, email, or payment details pass through Gridiron GM.</div>
       </div>
     </div>
   </section>
@@ -279,7 +290,7 @@
   <section>
     <h2>Advertising identifier</h2>
     <div class="h2-sub">iOS App Tracking Transparency</div>
-    <p>When you first open the app, iOS asks whether Gridiron GM may track you (the App Tracking Transparency prompt). In Europe, the UK and Switzerland this comes right after Google's ad consent form. If you tap Allow, AdMob, Unity Ads and Liftoff Monetize may use your device's advertising identifier to personalize and measure the optional reward adverts, which counts as tracking under Apple's rules. If you decline, adverts stay non‑personalized and the identifier is not shared. Either way the game plays exactly the same, and the "watch an advert" button works the same. You can change your answer at any time in iOS Settings, Privacy &amp; Security, Tracking.</p>
+    <p>Early on (usually the second time you open the app), iOS asks whether Gridiron GM may track you (the App Tracking Transparency prompt). In Europe, the UK and Switzerland this comes right after Google's ad consent form. If you tap Allow, AdMob, Unity Ads, Liftoff Monetize, AppLovin and Meta may use your device's advertising identifier to personalize and measure the optional reward adverts, which counts as tracking under Apple's rules. If you decline, adverts stay non‑personalized and the identifier is not shared. Either way the game plays exactly the same, and the "watch an advert" button works the same. You can change your answer at any time in iOS Settings, Privacy &amp; Security, Tracking. On Android, these advertisers use the advertising ID as your Google settings and consent choices allow; you can delete or reset it in Android Settings, Privacy, Ads.</p>
   </section>
 
   <section>
