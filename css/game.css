@@ -232,3 +232,4 @@ main{--acc:var(--acc-l)}
 .dl-a{flex:1 1 140px;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;border-radius:999px;background:var(--tb);color:var(--tf);font-weight:800;text-decoration:none}
 .dl-a:hover,.dl-a:focus-visible{filter:brightness(1.1);text-decoration:underline}
 @media (min-width:640px){.dlbox{grid-template-columns:72px 1fr auto}.dl-b{grid-column:auto;flex-wrap:nowrap}.dl-a{flex:0 0 auto}}
+@media (max-width:520px){.sec .wrap>p a,.band p a{white-space:normal}}
