@@ -1,3 +1,15 @@
+/* Page extras. The holiday look runs Dec 23, 2026 to Jan 4, 2027 by the visitor's clock, New Year's from Dec 31.
+   After that nothing loads. Preview any time with ?holiday=xmas or ?holiday=ny, or hide it with ?holiday=off. */
+(function () {
+  function load(src) { var s = document.createElement('script'); s.src = src; s.async = true; document.head.appendChild(s); }
+  /* decoration waits until the page itself is done, so it never slows the first view */
+  function after(f) { function go() { setTimeout(f, 600); } if (document.readyState === 'complete') go(); else window.addEventListener('load', go); }
+  var t = new Date(), m = (location.search.match(/[?&]holiday=(xmas|ny|off)\b/) || [])[1];
+  if (!m && t >= new Date(2026, 11, 23) && t < new Date(2027, 0, 5)) m = t < new Date(2026, 11, 31) ? 'xmas' : 'ny';
+  if (m && m !== 'off') { window.__holiday = m; after(function () { load('/js/holiday.js'); }); }
+  if (document.querySelector('.dlbox')) load('/js/getbar.js');
+})();
+
 /* Site analytics: cookieless page views and store clicks to the shared PostHog project.
    No cookies, no storage, no library. A random id lives only for this page view.
    Skips localhost, bots and visitors with Do Not Track or Global Privacy Control on. */
