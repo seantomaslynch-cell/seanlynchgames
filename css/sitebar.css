@@ -11,3 +11,4 @@
 .slg-bar nav.slg-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;border-radius:10px;color:#f1f3f2;background:none;border:0;font-weight:700;font-size:15px;text-decoration:none;text-transform:none;letter-spacing:0}
 .slg-bar nav.slg-nav a:hover{background:rgba(255,255,255,.1);color:#ffc21a}
 @media (max-width:420px){.slg-bar .slg-brand b{font-size:16px}.slg-bar nav.slg-nav a{padding:0 6px}}
+@media (max-width:389px){.slg-bar .slg-brand b{font-size:14px}.slg-bar nav.slg-nav a{padding:0 4px;font-size:14px}.slg-bar .slg-in{gap:6px}}

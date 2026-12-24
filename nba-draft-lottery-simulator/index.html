@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://us.i.posthog.com" crossorigin>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NBA draft lottery simulator: new 2027 rules and odds</title>
+<meta name="description" content="Free NBA draft lottery simulator with the new 2027 format: 16 teams, 37 balls and every pick drawn. Add your team names, run it and copy the results.">
+<link rel="canonical" href="https://seanlynchgames.com/nba-draft-lottery-simulator/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://seanlynchgames.com/nba-draft-lottery-simulator/">
+<meta property="og:site_name" content="Sean Lynch Games">
+<meta property="og:title" content="NBA draft lottery simulator: new 2027 rules and odds | Sean Lynch Games">
+<meta property="og:description" content="Free NBA draft lottery simulator with the new 2027 format: 16 teams, 37 balls and every pick drawn. Add your team names, run it and copy the results.">
+<meta property="og:image" content="https://seanlynchgames.com/img/og-hardwood-gm.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NBA draft lottery simulator: new 2027 rules and odds | Sean Lynch Games">
+<meta name="twitter:description" content="Free NBA draft lottery simulator with the new 2027 format: 16 teams, 37 balls and every pick drawn. Add your team names, run it and copy the results.">
+<meta name="twitter:image" content="https://seanlynchgames.com/img/og-hardwood-gm.jpg">
+<meta name="theme-color" content="#101418">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/hanken-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/game.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "NBA draft lottery simulator: new 2027 rules and odds", "description": "Free NBA draft lottery simulator with the new 2027 format: 16 teams, 37 balls and every pick drawn. Add your team names, run it and copy the results.", "url": "https://seanlynchgames.com/nba-draft-lottery-simulator/", "author": {"@type": "Organization", "name": "Sean Lynch Games", "url": "https://seanlynchgames.com/"}, "publisher": {"@type": "Organization", "name": "Sean Lynch Games", "url": "https://seanlynchgames.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many teams are in the new NBA draft lottery?", "acceptedAnswer": {"@type": "Answer", "text": "Sixteen, starting with the 2027 draft. That is the ten teams that miss the Play-In, the four 9 and 10 seeds, and the two teams that lose the 7 v 8 Play-In games."}}, {"@type": "Question", "name": "Who has the best odds at the No. 1 pick in 2027?", "acceptedAnswer": {"@type": "Answer", "text": "The seven teams that miss the Play-In but are not among the three worst records. Each has 3 of the 37 balls, which is an 8.1% chance. The three worst teams have 5.4% each."}}, {"@type": "Question", "name": "How far can the worst team in the NBA fall in the lottery?", "acceptedAnswer": {"@type": "Answer", "text": "To pick 12. The three teams with the worst records are protected from falling any lower."}}, {"@type": "Question", "name": "Is this simulator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It runs in your browser with no account and no ads."}}, {"@type": "Question", "name": "Is Hardwood GM free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is free to download on iPhone and Android, and no pack changes a rating, a contract or a result."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "NBA draft lottery simulator", "url": "https://seanlynchgames.com/nba-draft-lottery-simulator/", "description": "A free simulator of the NBA draft lottery format that starts with the 2027 draft.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Sean Lynch Games", "url": "https://seanlynchgames.com/"}}</script>
+<style>
+.tool{margin:24px 0;padding:clamp(16px,3vw,28px);border:1px solid var(--line);border-radius:18px;background:var(--surface)}
+.tool .row{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.tool button{font:inherit;font-weight:800;cursor:pointer;border:0}
+.tool button.alt{background:transparent;color:var(--fg);box-shadow:inset 0 0 0 2px var(--line)}
+.tool [hidden]{display:none}
+.lot-say{margin:16px 0 0;font-weight:700;min-height:1.5em}
+.lot-out{margin:12px 0 0;padding:0 0 0 2.2em;display:grid;gap:0 32px;min-height:0}
+.lot-out li{padding:8px 0 8px 6px;border-bottom:1px solid var(--line)}
+.lot-out li::marker{font-weight:800}
+.lot-out b{display:block}.lot-out small{color:var(--muted);font-size:14px}
+.lot-out li:first-child b{font-size:22px}
+.lot summary::before{content:"+";margin-right:10px;font-size:22px}.lot details[open] summary::before{content:"-"}
+.lot details{margin-top:18px}.lot summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.lot-teams{display:grid;gap:12px 20px}
+.lot-teams label{display:grid;grid-template-columns:1fr auto;gap:4px 10px;font-size:15px;font-weight:600}
+.lot-teams i{font-style:normal;font-weight:400;color:var(--muted)}
+.lot-teams input{grid-column:1/-1;width:100%;min-height:44px;padding:0 12px;font:inherit;font-size:16px;font-weight:400;color:var(--fg);background:var(--bg);border:1px solid var(--muted);border-radius:10px}
+@media (min-width:700px){.lot-teams{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="top ch-pr">
+<header class="wrap site-head">
+  <a class="brand" href="/" aria-label="Sean Lynch Games, home"><img class="mono" src="/img/favicon.svg" alt="" width="38" height="38"><b>Sean Lynch Games</b></a>
+  <nav aria-label="Primary"><a href="/#games">All games</a><a href="https://discord.gg/RfzHaZznNZ" rel="noopener">Discord</a><a class="ico" href="https://www.instagram.com/naesofficial/" aria-label="Instagram @NaesOfficial" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a><a class="ico" href="https://www.tiktok.com/@naesofficial" aria-label="TikTok @NaesOfficial" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.4 2.3 1.9 3.9 4.2 4.1v3.2c-1.5.1-2.9-.4-4.2-1.2v6.1c0 3.7-2.9 6.3-6.4 6.3-3.6 0-6.3-2.8-6.1-6.4.2-3.3 3.2-5.9 6.6-5.6v3.3c-1.6-.3-3.3.9-3.4 2.5-.1 1.6 1.2 2.9 2.8 2.9 1.7 0 2.9-1.2 2.9-3V3h3.6z"/></svg></a></nav>
+</header>
+</div>
+
+<main id="main" class="gp-hw" tabindex="-1">
+<section class="sec wide">
+  <div class="wrap">
+    <p class="chip"><a href="/guides/">Guides</a></p>
+    <h1>NBA draft lottery simulator: new 2027 rules and odds</h1>
+    <p>This free simulator uses the lottery format the NBA approved in May 2026, which starts with the 2027 draft. Sixteen teams share 37 lottery balls and all 16 picks are drawn. Press the button, or type in real team names first. It is a fan tool. It is not made by or affiliated with the NBA.</p>
+    <div class="tool lot" id="lot" role="group" aria-label="Draft lottery simulator">
+      <div class="row"><button type="button" class="btn lot-go">Run the lottery</button><button type="button" class="btn alt lot-fast" hidden>Skip to the end</button><button type="button" class="btn alt lot-copy" hidden>Copy the results</button></div>
+      <p class="lot-say" role="status">Sixteen teams, 37 balls. Press the button to draw.</p>
+      <ol class="lot-out"></ol>
+      <details><summary>Add your own team names</summary><div class="lot-teams"></div></details>
+      <noscript><p>The simulator needs JavaScript. The odds and rules below work without it.</p></noscript>
+    </div>
+    <!-- dlbox -->
+    <div class="dlbox"><img src="/img/hardwood-gm-144.webp" alt="" width="72" height="72" loading="lazy"><div class="dl-t"><b>Hardwood GM</b><span>Free basketball GM sim. Draft, trade and sign your way to a dynasty.</span></div><div class="dl-b"><a class="dl-a" href="https://apps.apple.com/app/apple-store/id6807935019?pt=129118166&amp;ct=site-search&amp;mt=8" rel="noopener">App Store</a><a class="dl-a" href="https://play.google.com/store/apps/details?id=com.hardwoodgm.app&amp;referrer=utm_source%3Dseanlynchgames%26utm_medium%3Dsearch%26utm_campaign%3Dhardwood-gm" rel="noopener">Google Play</a></div></div>
+  </div>
+</section>
+<section class="shots sm" aria-label="Hardwood GM screenshots">
+  <div class="strip wrap" role="region" aria-label="Hardwood GM screenshots, scroll sideways" tabindex="0">
+    <img src="/img/shots/hw-1-420.webp" alt="You are the GM: live game with the score and play-by-play" width="600" height="1304" loading="lazy" decoding="async">
+    <img src="/img/shots/hw-2-420.webp" alt="Timeout, down five going into the fourth: pick the coach&#x27;s call" width="600" height="1304" loading="lazy" decoding="async">
+    <img src="/img/shots/hw-3-420.webp" alt="Trade screen with a three-team offer from a rival GM" width="600" height="1304" loading="lazy" decoding="async">
+    <img src="/img/shots/hw-4-420.webp" alt="Free agency: match an offer sheet or let him go" width="600" height="1304" loading="lazy" decoding="async">
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2>The new lottery odds</h2>
+    <div class="cmp" role="region" aria-label="The new lottery odds" tabindex="0"><table><thead><tr><th scope="col">Team</th><th scope="col">Balls each</th><th scope="col">No. 1 pick</th><th scope="col">Top 3 pick</th><th scope="col">Top 5 pick</th><th scope="col">Average pick</th></tr></thead><tbody>
+<tr><th scope="row">Three worst records</th><td>2</td><td>5.4%</td><td>16.5%</td><td>28%</td><td>8.1</td></tr>
+<tr><th scope="row">Next seven teams out of the Play-In</th><td>3</td><td>8.1%</td><td>24%</td><td>39.2%</td><td>7.5</td></tr>
+<tr><th scope="row">Four 9 and 10 seeds in the Play-In</th><td>2</td><td>5.4%</td><td>16.5%</td><td>28%</td><td>9.1</td></tr>
+<tr><th scope="row">Two losers of the 7 v 8 Play-In games</th><td>1</td><td>2.7%</td><td>8.5%</td><td>14.9%</td><td>11.7</td></tr>
+</tbody></table></div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2>Where these numbers come from</h2>
+    <p>The balls and the No. 1 odds follow from the NBA rules: 2 out of 37 is 5.4%, 3 out of 37 is 8.1% and 1 out of 37 is 2.7%. I worked out the other columns by running this simulator one million times, so they are close estimates, not official figures.</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2>How the new NBA draft lottery works</h2>
+    <ul class="gl">
+      <li>Sixteen teams are in it, up from 14: the ten that miss the Play-In, the four 9 and 10 seeds, and the two teams that lose the 7 v 8 games.</li>
+      <li>All 16 picks are drawn. Before, only the top four were.</li>
+      <li>The three worst teams get fewer balls than the seven above them, so losing on purpose no longer pays the way it did.</li>
+      <li>Those three teams cannot fall lower than pick 12. Everyone else can fall to 16.</li>
+      <li>No team&#x27;s own pick can be No. 1 two years in a row, or land in the top five three years in a row.</li>
+      <li>The format covers the 2027, 2028 and 2029 drafts. The league then votes on what comes next.</li>
+    </ul>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2>What this simulator does and does not do</h2>
+    <ul class="gl">
+      <li>It draws one pick at a time, with each team&#x27;s chance set by its share of the balls still in play.</li>
+      <li>If the three worst teams are still waiting when their last safe spots come up, those spots go to them. The NBA has not spelled out this step in its public explainer, so this is my reading of the rule.</li>
+      <li>It does not apply the limits on back-to-back top picks, and it does not track traded picks.</li>
+      <li>Team names you type stay on your own device.</li>
+    </ul>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2>Like running the draft? Try being the GM</h2>
+    <p>I make Hardwood GM, a free basketball GM sim for iPhone and Android. The draft runs all season there: you send out scouts, watch the lottery, and then live with the pick for ten years. Its league is fictional and its lottery works the older way, with the top four picks drawn.</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <ul class="gl">
+      <li><b>How many teams are in the new NBA draft lottery?</b> Sixteen, starting with the 2027 draft. That is the ten teams that miss the Play-In, the four 9 and 10 seeds, and the two teams that lose the 7 v 8 Play-In games.</li>
+      <li><b>Who has the best odds at the No. 1 pick in 2027?</b> The seven teams that miss the Play-In but are not among the three worst records. Each has 3 of the 37 balls, which is an 8.1% chance. The three worst teams have 5.4% each.</li>
+      <li><b>How far can the worst team in the NBA fall in the lottery?</b> To pick 12. The three teams with the worst records are protected from falling any lower.</li>
+      <li><b>Is this simulator free?</b> Yes. It runs in your browser with no account and no ads.</li>
+      <li><b>Is Hardwood GM free?</b> Yes. It is free to download on iPhone and Android, and no pack changes a rating, a contract or a result.</li>
+    </ul>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2>Get Hardwood GM</h2>
+    <p class="gl-p">See the <a href="/hardwood-gm/">Hardwood GM page</a> or start with a guide: <a href="/guides/hardwood-gm-draft-and-trades/">Hardwood GM draft and trade guide: scouting, picks, deals</a>, <a href="/guides/hardwood-gm-how-to-rebuild-a-team/">How to rebuild a team in Hardwood GM</a>. Questions? Ask in the <a href="https://discord.gg/RfzHaZznNZ" rel="noopener">Discord</a>. <a href="/nba-gm-game-mobile/">Also see NBA GM games on mobile</a>. <a href="/games-like-nba-2k-mygm/">Also see games like NBA 2K MyGM</a>. <a href="/random-life-generator/">Also try the random life generator</a>.</p>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="ft-top">
+      <div class="ft-brand">
+        <a class="ft-logo" href="/"><img src="/img/favicon.svg" alt="" width="56" height="56" loading="lazy"><span><b>Sean Lynch Games</b><small>Games for iPhone and Android</small></span></a>
+        <p>Sports sims, a life sim and strategy games, built and updated by one developer.</p>
+        <div class="ft-social">
+          <a href="https://www.instagram.com/naesofficial/" aria-label="Instagram @NaesOfficial" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg><span>Instagram</span></a>
+          <a href="https://www.tiktok.com/@naesofficial" aria-label="TikTok @NaesOfficial" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.4 2.3 1.9 3.9 4.2 4.1v3.2c-1.5.1-2.9-.4-4.2-1.2v6.1c0 3.7-2.9 6.3-6.4 6.3-3.6 0-6.3-2.8-6.1-6.4.2-3.3 3.2-5.9 6.6-5.6v3.3c-1.6-.3-3.3.9-3.4 2.5-.1 1.6 1.2 2.9 2.8 2.9 1.7 0 2.9-1.2 2.9-3V3h3.6z"/></svg><span>TikTok</span></a>
+          <a href="https://discord.gg/RfzHaZznNZ" aria-label="Join the Sean Lynch Games Discord" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.7-3.6-13.7zM8 15.4c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg><span>Discord</span></a>
+        </div>
+      </div>
+      <nav class="ft-col" aria-label="Games"><p class="ft-h">Games</p><ul><li><a href="/lifeline/">LifeLine</a></li><li><a href="/hardwood-gm/">Hardwood GM</a></li><li><a href="/gridiron-gm/">Gridiron GM</a></li><li><a href="/gatecrash-army/">Gatecrash Army</a></li><li><a href="/diamondedge/">DiamondEdge</a></li></ul></nav>
+      <nav class="ft-col" aria-label="Support"><p class="ft-h">Support</p><ul><li><a href="mailto:support@seanlynchgames.com">Email support</a></li><li><a href="https://discord.gg/RfzHaZznNZ" rel="noopener">Discord community</a></li><li><a href="https://apps.apple.com/developer/id6804358221" rel="noopener">App Store</a></li><li><a href="https://play.google.com/store/apps/developer?id=Sean+T+Lynch" rel="noopener">Google Play</a></li><li><a href="/updates/">Updates</a></li><li><a href="/guides/">Guides</a></li><li><a href="/press/">Press</a></li></ul></nav>
+    </div>
+    <div class="ft-bot"><span>&copy; 2026 Sean Lynch Games. This site counts visits without cookies.</span><a href="mailto:support@seanlynchgames.com">support@seanlynchgames.com</a></div>
+  </div>
+</footer>
+<script src="/js/a.js" defer></script>
+<script src="/js/lottery.js" defer></script>
+</body>
+</html>
