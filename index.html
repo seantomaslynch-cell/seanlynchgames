@@ -171,6 +171,7 @@ h1.title{font-size:clamp(44px,7vw,96px);font-size:clamp(44px,15cqi,104px);line-h
 .hguides{padding:clamp(24px,4vw,40px) 0 clamp(48px,7vw,88px)}
 .hg-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .hg-all{font-weight:700;color:inherit;text-underline-offset:3px;min-height:44px;display:inline-flex;align-items:center}
+.hpop{padding-top:0}.hpills{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}.hpills a{display:inline-flex;align-items:center;min-height:48px;padding:10px 18px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:inherit;font-weight:700;text-decoration:none}.hpills a:hover,.hpills a:focus-visible{border-color:var(--accent);text-decoration:underline}
 .hgcards{list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
 .hgcards a{display:flex;flex-direction:column;height:100%;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface);color:inherit;text-decoration:none;transition:transform .2s,border-color .2s}
 .hgcards a:hover,.hgcards a:focus-visible{transform:translateY(-3px);border-color:var(--accent)}
@@ -195,6 +196,7 @@ h1.title{font-size:clamp(44px,7vw,96px);font-size:clamp(44px,15cqi,104px);line-h
 .about .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:center}
 @media (min-width:700px){.about .wrap{grid-template-columns:140px minmax(0,1fr);gap:36px}}
 .about .avatar{width:120px;height:120px;border-radius:50%;display:grid;place-items:center;background:#101418;box-shadow:inset 0 0 0 2px rgba(255,194,26,.45)}
+.about p a{color:inherit;font-weight:700;text-underline-offset:3px}
 .about p{font-size:clamp(18px,1.9vw,21px);line-height:1.55;margin:0 0 12px;max-width:62ch}
 
 /* rail */
@@ -300,7 +302,7 @@ html.ios .stores .store[href*="play.google.com"],html.ios .bar .store[href*="pla
   .site-head nav a[href="#games"],.site-head nav a[href="#support"]{display:none}
 }
 @media (max-width:340px){.brand b{display:none}}
-@media (max-width:359px){
+@media (max-width:374px){
   .brand b{font-size:13px}
   .site-head nav a{padding:0 4px}
   .site-head nav a.ico{padding:0}
@@ -424,7 +426,7 @@ html.ios .stores .store[href*="play.google.com"],html.ios .bar .store[href*="pla
         </div>
         <figure class="qr"><img src="/img/qr/gridiron-gm.svg" alt="QR code to get Gridiron GM on your phone" width="96" height="96" loading="lazy" decoding="async"><figcaption>Scan to get it on your phone</figcaption></figure>
       </div>
-      <p class="free">Free on iPhone and Android<span class="rt" data-asid="6807910129">&#9733; 4.6 on the App Store (18 ratings)</span></p>
+      <p class="free">Free on iPhone and Android<span class="rt" data-asid="6807910129">&#9733; 4.6 on the App Store (19 ratings)</span></p>
       <a class="more" href="/gridiron-gm/">More about Gridiron GM</a>
     </div>
     <div class="stage">
@@ -516,6 +518,23 @@ html.ios .stores .store[href*="play.google.com"],html.ios .bar .store[href*="pla
   </div>
 </section>
 
+<section class="hguides hpop" aria-labelledby="h-pop">
+  <div class="wrap">
+    <h2 id="h-pop">Popular comparisons</h2>
+    <ul class="hpills">
+      <li><a href="/best-basketball-gm-games/">Best basketball GM games</a></li>
+      <li><a href="/best-football-gm-games-mobile/">Best football GM games for mobile</a></li>
+      <li><a href="/best-american-football-games-mobile/">Best American football games for mobile</a></li>
+      <li><a href="/games-like-retro-bowl/">Games like Retro Bowl</a></li>
+      <li><a href="/games-like-hoop-land/">Games like Hoop Land</a></li>
+      <li><a href="/crowd-runner-games/">Crowd runner games</a></li>
+      <li><a href="/games-like-mob-control/">Games like Mob Control</a></li>
+      <li><a href="/free-offline-games-iphone/">Free offline games for iPhone</a></li>
+      <li><a href="/games-like-bitlife/">Games like BitLife</a></li>
+    </ul>
+  </div>
+</section>
+
 <!-- ABOUT -->
 <section class="about" id="about" aria-labelledby="h-about">
   <div class="wrap">
@@ -524,6 +543,7 @@ html.ios .stores .store[href*="play.google.com"],html.ios .bar .store[href*="pla
       <h2 id="h-about">About</h2>
       <p>Hi, I'm Sean, a lifelong sports fan in the United States. I started making games to build the sports sims I always wanted to play.</p>
       <p>Every game is free to play, and updates come straight from what players ask for.</p>
+      <p><a href="/about/">More about me and how I make this site</a></p>
     </div>
   </div>
 </section>
