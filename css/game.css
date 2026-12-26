@@ -290,3 +290,4 @@ main{--acc:var(--acc-l)}
   .sec.clip>.wrap>.clip-t{grid-column:2}
   .clip-t ol{font-size:21px;gap:14px}
 }
+.ans{border:2px solid var(--acc);border-radius:14px;padding:16px 18px}
