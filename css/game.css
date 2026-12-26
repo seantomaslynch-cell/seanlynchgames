@@ -268,3 +268,25 @@ main{--acc:var(--acc-l)}
 .bars li>b{grid-row:1;grid-column:2;margin-left:calc((100% - 64px)*var(--n) + 8px);font-variant-numeric:tabular-nums}
 @media (max-width:480px){.bars li{grid-template-columns:minmax(0,1fr)}.bars li>i,.bars li>b{grid-row:2;grid-column:1}}
 @media (forced-colors:active){.bars li>i{background:CanvasText}}
+
+/* gameplay clip on the game pages (js/clip.js) */
+.clip .wrap{display:grid;gap:26px;justify-items:center}
+.phone{position:relative;margin:0;width:min(100%,280px);padding:9px;border-radius:40px;background:#0b0d10;box-shadow:0 0 0 1px rgba(255,255,255,.14),0 24px 50px rgba(0,0,0,.28)}
+.phone video{display:block;width:100%;height:auto;aspect-ratio:540/1168;border-radius:32px;background:#0b0d10;object-fit:cover}
+.clip-b{position:absolute;right:-12px;bottom:26px;display:grid;place-items:center;width:48px;height:48px;padding:0;border:0;border-radius:50%;background:#0b0d10;color:#fff;box-shadow:0 0 0 2px rgba(255,255,255,.5),0 6px 16px rgba(0,0,0,.35);cursor:pointer}
+.clip-b[hidden]{display:none}
+.clip-b svg{fill:currentColor}
+.clip-b .i-pause,.clip-b.on .i-play{display:none}
+.clip-b.on .i-pause{display:block}
+.clip-t{width:100%}
+.clip-t ol{margin:0;padding-left:1.3em;display:grid;gap:10px;font-size:19px}
+.clip-t li::marker{font-weight:800;color:var(--acc)}
+.clip-n{margin:18px 0 0;color:var(--muted);font-size:15px}
+.clip+.shots{padding-top:0}
+@media (min-width:900px){
+  .sec.clip>.wrap{grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(40px,7vw,96px);align-items:center;max-width:980px}
+  .phone{width:300px}
+  .sec.clip>.wrap>.phone{grid-column:1}
+  .sec.clip>.wrap>.clip-t{grid-column:2}
+  .clip-t ol{font-size:21px;gap:14px}
+}

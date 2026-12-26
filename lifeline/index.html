@@ -26,7 +26,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script>(function(){var u=navigator.userAgent||'',c=document.documentElement.classList;if(/iPhone|iPod/.test(u))c.add('ios');else if(/Android/.test(u))c.add('android')})();</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["MobileApplication","VideoGame"],"name":"LifeLine","url":"https://seanlynchgames.com/lifeline/","description":"LifeLine is a free text life simulator for iPhone and Android. Press Age to live a year, make the choices, and play a whole life offline with no account.","operatingSystem":"iOS, Android","applicationCategory":"GameApplication","image":"https://seanlynchgames.com/img/lifeline.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"installUrl":["https://apps.apple.com/app/id6806907577","https://play.google.com/store/apps/details?id=com.lifelinesimulator.game"],"publisher":{"@type":"Organization","@id":"https://seanlynchgames.com/#org","name":"Sean Lynch Games","url":"https://seanlynchgames.com/"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.2","ratingCount":26,"bestRating":"5","worstRating":"1"},"alternateName":["Lifeline: Life Simulator"],"genre":["Simulation","Role playing","Life simulation"],"gamePlatform":["iPhone","Android"],"playMode":"SinglePlayer","screenshot":["https://seanlynchgames.com/img/shots/ll-1.webp","https://seanlynchgames.com/img/shots/ll-2.webp","https://seanlynchgames.com/img/shots/ll-3.webp","https://seanlynchgames.com/img/shots/ll-4.webp"],"author":{"@type":"Person","@id":"https://seanlynchgames.com/about/#sean","name":"Sean Lynch","url":"https://seanlynchgames.com/about/"},"softwareVersion":"5.4.0","dateModified":"2026-12-22"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://seanlynchgames.com/"},{"@type":"ListItem","position":2,"name":"LifeLine","item":"https://seanlynchgames.com/lifeline/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["MobileApplication","VideoGame"],"name":"LifeLine","url":"https://seanlynchgames.com/lifeline/","description":"LifeLine is a free text life simulator for iPhone and Android. Press Age to live a year, make the choices, and play a whole life offline with no account.","operatingSystem":"iOS, Android","applicationCategory":"GameApplication","image":"https://seanlynchgames.com/img/lifeline.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"installUrl":["https://apps.apple.com/app/id6806907577","https://play.google.com/store/apps/details?id=com.lifelinesimulator.game"],"publisher":{"@type":"Organization","@id":"https://seanlynchgames.com/#org","name":"Sean Lynch Games","url":"https://seanlynchgames.com/"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.2","ratingCount":26,"bestRating":"5","worstRating":"1"},"alternateName":["Lifeline: Life Simulator"],"genre":["Simulation","Role playing","Life simulation"],"gamePlatform":["iPhone","Android"],"playMode":"SinglePlayer","screenshot":["https://seanlynchgames.com/img/shots/ll-1.webp","https://seanlynchgames.com/img/shots/ll-2.webp","https://seanlynchgames.com/img/shots/ll-3.webp","https://seanlynchgames.com/img/shots/ll-4.webp"],"author":{"@type":"Person","@id":"https://seanlynchgames.com/about/#sean","name":"Sean Lynch","url":"https://seanlynchgames.com/about/"},"softwareVersion":"5.4.0","dateModified":"2026-12-22"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://seanlynchgames.com/"},{"@type":"ListItem","position":2,"name":"LifeLine","item":"https://seanlynchgames.com/lifeline/"}]},{"@type":"VideoObject","name":"LifeLine gameplay","description":"LifeLine gameplay clip: a teenager answering three choices, from a spelling bee to a sixteenth birthday.","thumbnailUrl":"https://seanlynchgames.com/img/clips/lifeline.webp","contentUrl":"https://seanlynchgames.com/img/clips/lifeline.mp4","uploadDate":"2026-12-26T09:00:00-05:00","duration":"PT22S"}]}</script>
 <link rel="preload" href="/fonts/hanken-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/game.css">
@@ -71,6 +71,21 @@
     </div>
   </div>
 </section>
+<!-- clip -->
+<section class="sec clip" aria-labelledby="h-clip">
+  <div class="wrap">
+    <figure class="phone">
+      <video src="/img/clips/lifeline.mp4" poster="/img/clips/lifeline.webp" width="540" height="1168" preload="none" muted loop playsinline controls aria-label="LifeLine gameplay: a teenager answering three choices, from a spelling bee to a sixteenth birthday. No sound."></video>
+      <button class="clip-b" type="button" hidden data-play="Play the gameplay clip" data-pause="Pause the gameplay clip"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path class="i-play" d="M7 4.5v15l12-7.5z"/><path class="i-pause" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
+    </figure>
+    <div class="clip-t">
+      <h2 id="h-clip">One year, one choice at a time</h2>
+      <ol><li>Press Age to live a year.</li><li>Pick what you do. Risky choices are marked.</li><li>Your stats move, and the year goes into your story.</li></ol>
+      <p class="clip-n">Real gameplay, 22 seconds, no sound.</p>
+    </div>
+  </div>
+</section>
+<!-- /clip -->
 <section class="shots" aria-labelledby="h-shots">
   <h2 class="sr" id="h-shots">Screenshots</h2>
   <div class="strip wrap" role="region" aria-label="LifeLine screenshots" tabindex="0">
@@ -167,5 +182,6 @@
   </div>
 </footer>
 <script src="/js/a.js" defer></script>
+<script src="/js/clip.js" defer></script>
 </body>
 </html>
