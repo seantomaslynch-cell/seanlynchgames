@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://us.i.posthog.com" crossorigin>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Superstar or depth? What wins titles in Hardwood GM</title>
+<meta name="description" content="I simulated 400 Hardwood GM seasons, then gave one team four rosters at the same price. The superstar team won 57 games. The deep team won 45.">
+<link rel="canonical" href="https://seanlynchgames.com/guides/hardwood-gm-superstar-or-depth/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://seanlynchgames.com/guides/hardwood-gm-superstar-or-depth/">
+<meta property="og:site_name" content="Sean Lynch Games">
+<meta property="og:title" content="Superstar or depth? What wins titles in Hardwood GM | Sean Lynch Games">
+<meta property="og:description" content="I simulated 400 Hardwood GM seasons, then gave one team four rosters at the same price. The superstar team won 57 games. The deep team won 45.">
+<meta property="og:image" content="https://seanlynchgames.com/img/og-guide-hardwood-gm-beginners-guide.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Superstar or depth? What wins titles in Hardwood GM | Sean Lynch Games">
+<meta name="twitter:description" content="I simulated 400 Hardwood GM seasons, then gave one team four rosters at the same price. The superstar team won 57 games. The deep team won 45.">
+<meta name="twitter:image" content="https://seanlynchgames.com/img/og-guide-hardwood-gm-beginners-guide.jpg">
+<meta name="theme-color" content="#101418">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/hanken-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/game.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Superstar or depth? What wins titles in Hardwood GM", "description": "I simulated 400 Hardwood GM seasons, then gave one team four rosters at the same price. The superstar team won 57 games. The deep team won 45.", "url": "https://seanlynchgames.com/guides/hardwood-gm-superstar-or-depth/", "author": {"@type": "Person", "@id": "https://seanlynchgames.com/about/#sean", "name": "Sean Lynch", "url": "https://seanlynchgames.com/about/"}, "publisher": {"@type": "Organization", "name": "Sean Lynch Games"}, "dateModified": "2026-12-26", "datePublished": "2026-12-26", "image": "https://seanlynchgames.com/img/og-guide-hardwood-gm-beginners-guide.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it better to have one superstar or a deep team in Hardwood GM?", "acceptedAnswer": {"@type": "Answer", "text": "One superstar, if the cost is the same. In my test the superstar team averaged 57 wins and the deep team averaged 45."}}, {"@type": "Question", "name": "Can you win a title without a star in Hardwood GM?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but it is rare. Teams with nobody rated 80 or more won the title 1.3% of the time, against 11.8% for teams with a player rated 90 or more."}}, {"@type": "Question", "name": "Is one superstar better than two stars?", "acceptedAnswer": {"@type": "Answer", "text": "They came out even. One player at 94 and two players at 88 both averaged 57 wins for the same money. Two stars leave you better covered if one gets hurt."}}, {"@type": "Question", "name": "Are these real NBA numbers?", "acceptedAnswer": {"@type": "Answer", "text": "No. They come from simulations of Hardwood GM, which has fictional players. Hardwood GM is not affiliated with the NBA."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="top ch-pr">
+<header class="wrap site-head">
+  <a class="brand" href="/" aria-label="Sean Lynch Games, home"><img class="mono" src="/img/favicon.svg" alt="" width="38" height="38"><b>Sean Lynch Games</b></a>
+  <nav aria-label="Primary"><a href="/#games">All games</a><a href="https://discord.gg/RfzHaZznNZ" rel="noopener">Discord</a><a class="ico" href="https://www.instagram.com/naesofficial/" aria-label="Instagram @NaesOfficial" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a><a class="ico" href="https://www.tiktok.com/@naesofficial" aria-label="TikTok @NaesOfficial" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.4 2.3 1.9 3.9 4.2 4.1v3.2c-1.5.1-2.9-.4-4.2-1.2v6.1c0 3.7-2.9 6.3-6.4 6.3-3.6 0-6.3-2.8-6.1-6.4.2-3.3 3.2-5.9 6.6-5.6v3.3c-1.6-.3-3.3.9-3.4 2.5-.1 1.6 1.2 2.9 2.8 2.9 1.7 0 2.9-1.2 2.9-3V3h3.6z"/></svg></a></nav>
+</header>
+</div>
+
+<main id="main" class="gp-hw" tabindex="-1">
+<section class="sec wide">
+  <div class="wrap">
+    <p class="chip"><a href="/guides/">Guides</a></p>
+    <h1>Superstar or depth? What wins titles in Hardwood GM</h1>
+    <p class="by">By <a href="/about/">Sean Lynch</a>. Updated December 26, 2026.</p>
+    <p>Pay for the superstar. In Hardwood GM, a team built around one superstar won 57 games a season on average. A deep team with the same payroll and no star won 45.</p>
+    <p>Hardwood GM is my free basketball general manager sim. I ran two tests: 400 full seasons to see who wins the title, and a head-to-head test of four rosters that cost the same. These are results from the game, not from the NBA.</p>
+    <!-- dlbox -->
+    <div class="dlbox"><img src="/img/hardwood-gm-144.webp" alt="" width="72" height="72"><div class="dl-t"><b>Hardwood GM</b><span>Free basketball GM sim. Draft, trade and sign your way to a dynasty.</span></div><div class="dl-b"><a class="dl-a" href="https://apps.apple.com/app/apple-store/id6807935019?pt=129118166&amp;ct=site-guide&amp;mt=8" rel="noopener">App Store</a><a class="dl-a" href="https://play.google.com/store/apps/details?id=com.hardwoodgm.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dguide" rel="noopener">Google Play</a></div><figure class="dl-qr"><img src="/img/qr/hardwood-gm.svg" alt="" width="84" height="84" loading="lazy" decoding="async"><figcaption>Scan with your phone</figcaption></figure></div>
+  </div>
+</section>
+<section class="shots sm" aria-label="Hardwood GM screenshots">
+  <div class="strip wrap" role="region" aria-label="Hardwood GM screenshots, scroll sideways" tabindex="0">
+    <img src="/img/shots/hw-1-420.webp" alt="You are the GM: live game with the score and play-by-play" width="600" height="1304" loading="lazy" decoding="async">
+    <img src="/img/shots/hw-2-420.webp" alt="Timeout, down five going into the fourth: pick the coach&#x27;s call" width="600" height="1304" loading="lazy" decoding="async">
+    <img src="/img/shots/hw-3-420.webp" alt="Trade screen with a three-team offer from a rival GM" width="600" height="1304" loading="lazy" decoding="async">
+    <img src="/img/shots/hw-4-420.webp" alt="Free agency: match an offer sheet or let him go" width="600" height="1304" loading="lazy" decoding="async">
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2>The same money spent four ways</h2>
+    <figure class="bars">
+    <figcaption><b>Average wins in an 82-game season</b><span>One team, 84 leagues for each roster, about $172 million for the top eight players.</span></figcaption>
+    <ul>
+      <li style="--n:1.000"><span>One superstar</span><i></i><b>57</b></li>
+      <li style="--n:1.000"><span>Two stars</span><i></i><b>57</b></li>
+      <li style="--n:0.860"><span>Two good players</span><i></i><b>49</b></li>
+      <li style="--n:0.789"><span>Deep, no star</span><i></i><b>45</b></li>
+    </ul>
+    </figure>
+    <div class="cmp" role="region" aria-label="The same money spent four ways" tabindex="0"><table><thead><tr><td></td><th scope="col">Ratings of the top eight</th><th scope="col">Average wins</th><th scope="col">Made the playoffs</th><th scope="col">Titles in 84 tries</th></tr></thead><tbody>
+<tr><th scope="row">One superstar</th><td>94, 76, 74, 72, 70, 68, 64, 62</td><td>57</td><td>93%</td><td>10</td></tr>
+<tr><th scope="row">Two stars</th><td>88, 88, 72, 72, 68, 66, 62, 62</td><td>57</td><td>96%</td><td>9</td></tr>
+<tr><th scope="row">Two good players</th><td>80, 80, 74, 72, 68, 66, 64, 62</td><td>49</td><td>76%</td><td>1</td></tr>
+<tr><th scope="row">Deep, no star</th><td>72, 72, 72, 72, 72, 72, 72, 70</td><td>45</td><td>63%</td><td>4</td></tr></tbody></table></div>
+    <p>The win totals are solid, give or take about two games. The title counts are small, so read them as a hint and not as exact odds.</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2>Why stars are a bargain</h2>
+    <ul class="gl">
+      <li>There is a maximum salary. In the first season, a player with eight years in the league hits his maximum of $49.5 million at about 82 overall. A 94 costs the same as an 82.</li>
+      <li>Below that line, price rises quickly. An 80 asks for about $45 million, and a 72 asks for about $22 million.</li>
+      <li>So the worst value on the market is a very good player who is not quite a star. You pay close to the maximum and do not get a player who changes games.</li>
+      <li>The best player also creates shots when a play breaks down, and the game gives his offense extra weight for that. Defense has no star bonus, so the other four still have to guard people.</li>
+    </ul>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2>Who wins the title in a normal league</h2>
+    <figure class="bars">
+    <figcaption><b>Chance of winning the title, by best player on the team</b><span>Computer-run teams over 400 seasons. With 32 teams, an average team has a 3.1% chance.</span></figcaption>
+    <ul>
+      <li style="--n:0.034"><span>Best player under 75</span><i></i><b>0.4%</b></li>
+      <li style="--n:0.136"><span>75 to 79</span><i></i><b>1.6%</b></li>
+      <li style="--n:0.297"><span>80 to 84</span><i></i><b>3.5%</b></li>
+      <li style="--n:0.653"><span>85 to 89</span><i></i><b>7.7%</b></li>
+      <li style="--n:1.000"><span>90 or more</span><i></i><b>11.8%</b></li>
+    </ul>
+    </figure>
+    <p>Teams whose best player was rated 85 or more were 16% of the league and won 41% of the titles. You do not need the very best player in the league, though. Only 15% of champions had him.</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2>Depth helps once you have the star</h2>
+    <div class="cmp" role="region" aria-label="Depth helps once you have the star" tabindex="0"><table><thead><tr><th scope="col">Best player</th><th scope="col">Thin bench</th><th scope="col">Average bench</th><th scope="col">Deep bench</th></tr></thead><tbody>
+<tr><th scope="row">Under 80</th><td>0.5%</td><td>1.7%</td><td>2.3%</td></tr>
+<tr><th scope="row">80 to 84</th><td>2.2%</td><td>3.6%</td><td>4.7%</td></tr>
+<tr><th scope="row">85 to 89</th><td>3.9%</td><td>8.1%</td><td>9.3%</td></tr>
+<tr><th scope="row">90 or more</th><td>5.1%</td><td>11.0%</td><td>16.0%</td></tr></tbody></table></div>
+    <p>Each number is the chance of winning the title. Bench here means the average rating of a team&#x27;s fourth to eighth best players, with the league split into three equal groups.</p>
+    <p>Read across any row and depth helps. Read down any column and the star helps more. Teams with a 90 are rare, so that row is the least certain. Only 39 teams in the test had a 90 and a thin bench.</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2>What a champion looks like</h2>
+    <div class="cmp two" role="region" aria-label="What a champion looks like" tabindex="0"><table><thead><tr><td></td><th scope="col">Average champion</th><th scope="col">Average team</th></tr></thead><tbody>
+<tr><th scope="row">Best player</th><td>84</td><td>80</td></tr>
+<tr><th scope="row">Second best</th><td>78</td><td>75</td></tr>
+<tr><th scope="row">Third best</th><td>74</td><td>72</td></tr>
+<tr><th scope="row">Fourth best</th><td>71</td><td>70</td></tr>
+<tr><th scope="row">Fifth best</th><td>69</td><td>68</td></tr>
+<tr><th scope="row">Sixth best</th><td>67</td><td>66</td></tr>
+<tr><th scope="row">Eighth best</th><td>64</td><td>63</td></tr></tbody></table></div>
+    <p>Champions are better at every spot, but the gap is widest at the top: about four points for the best player and one for the bench.</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2>The risk: your star gets hurt</h2>
+    <p>Among teams with a player rated 88 or more, 11% won the title when he was healthy as the playoffs started, and 6% when he was hurt. Two stars at 88 won as many games as one at 94, so a pair may be the safer version of the same plan.</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2>How to use this in your franchise</h2>
+    <ul class="gl">
+      <li>Offer the maximum to a true star without much worry. Think hard before you offer nearly the same to an 80.</li>
+      <li>In a trade, two good players for one great one is usually a win for the side that gets the great one. Then rebuild the bench with cheap deals.</li>
+      <li>Fill the bench with rookies, minimum deals and players in the 60s. You need them to be decent, not expensive. The <a href="/guides/hardwood-gm-free-agency-and-contracts/">free agency and contracts guide</a> shows where to find them.</li>
+      <li>If you have no star, use the draft. A rookie who becomes one is on a small salary for years. See the <a href="/guides/hardwood-gm-draft-and-trades/">draft and trades guide</a>.</li>
+      <li>Watch personalities. A star with a big ego can hurt the locker room, and this test did not measure that.</li>
+    </ul>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2>How I got these numbers</h2>
+    <p>Both tests ran on Hardwood GM 2.22.0, using the code of the game itself. If your phone still has 2.21.0, the answer is the same: I repeated the roster test there in 40 leagues, and the superstar team won 59 games and the deep team won 47. For the title odds I ran 40 leagues for 10 seasons each and looked at every roster as the playoffs began, which gave 12,400 team seasons. I left out the one team set as the player, because it was on autopilot.</p>
+    <p>For the roster test I took the same team in 84 new leagues and set its top eight players to the ratings in the table. All of them were 28 years old with eight years in the league, and the rest of the roster was rated 58. Then I played the season and the playoffs. Nobody made trades or changed the lineup during the season. A good GM can beat these numbers, and future updates may change them.</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2>Questions people ask</h2>
+    <h3>Is it better to have one superstar or a deep team in Hardwood GM?</h3>
+    <p>One superstar, if the cost is the same. In my test the superstar team averaged 57 wins and the deep team averaged 45.</p>
+    <h3>Can you win a title without a star in Hardwood GM?</h3>
+    <p>Yes, but it is rare. Teams with nobody rated 80 or more won the title 1.3% of the time, against 11.8% for teams with a player rated 90 or more.</p>
+    <h3>Is one superstar better than two stars?</h3>
+    <p>They came out even. One player at 94 and two players at 88 both averaged 57 wins for the same money. Two stars leave you better covered if one gets hurt.</p>
+    <h3>Are these real NBA numbers?</h3>
+    <p>No. They come from simulations of Hardwood GM, which has fictional players. Hardwood GM is not affiliated with the NBA.</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2>Get Hardwood GM</h2>
+    <!-- dlbox -->
+    <div class="dlbox"><img src="/img/hardwood-gm-144.webp" alt="" width="72" height="72" loading="lazy"><div class="dl-t"><b>Hardwood GM</b><span>Free basketball GM sim. Draft, trade and sign your way to a dynasty.</span></div><div class="dl-b"><a class="dl-a" href="https://apps.apple.com/app/apple-store/id6807935019?pt=129118166&amp;ct=site-guide-end&amp;mt=8" rel="noopener">App Store</a><a class="dl-a" href="https://play.google.com/store/apps/details?id=com.hardwoodgm.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dguide_end" rel="noopener">Google Play</a></div></div>
+    <p>Hardwood GM is free on iPhone and Android. See the <a href="/hardwood-gm/">Hardwood GM page</a>, or read about <a href="/guides/hardwood-gm-draft-and-trades/">the draft and trades</a> and <a href="/guides/hardwood-gm-free-agency-and-contracts/">free agency and contracts</a>.</p>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="ft-top">
+      <div class="ft-brand">
+        <a class="ft-logo" href="/"><img src="/img/favicon.svg" alt="" width="56" height="56" loading="lazy"><span><b>Sean Lynch Games</b><small>Games for iPhone and Android</small></span></a>
+        <p>Sports sims, a life sim and strategy games, built and updated by one developer.</p>
+        <div class="ft-social">
+          <a href="https://www.instagram.com/naesofficial/" aria-label="Instagram @NaesOfficial" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg><span>Instagram</span></a>
+          <a href="https://www.tiktok.com/@naesofficial" aria-label="TikTok @NaesOfficial" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.4 2.3 1.9 3.9 4.2 4.1v3.2c-1.5.1-2.9-.4-4.2-1.2v6.1c0 3.7-2.9 6.3-6.4 6.3-3.6 0-6.3-2.8-6.1-6.4.2-3.3 3.2-5.9 6.6-5.6v3.3c-1.6-.3-3.3.9-3.4 2.5-.1 1.6 1.2 2.9 2.8 2.9 1.7 0 2.9-1.2 2.9-3V3h3.6z"/></svg><span>TikTok</span></a>
+          <a href="https://discord.gg/RfzHaZznNZ" aria-label="Join the Sean Lynch Games Discord" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.7-3.6-13.7zM8 15.4c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg><span>Discord</span></a>
+        </div>
+      </div>
+      <nav class="ft-col" aria-label="Games"><p class="ft-h">Games</p><ul><li><a href="/lifeline/">LifeLine</a></li><li><a href="/hardwood-gm/">Hardwood GM</a></li><li><a href="/gridiron-gm/">Gridiron GM</a></li><li><a href="/gatecrash-army/">Gatecrash Army</a></li><li><a href="/diamondedge/">DiamondEdge</a></li></ul></nav>
+      <nav class="ft-col" aria-label="Support"><p class="ft-h">Support</p><ul><li><a href="mailto:support@seanlynchgames.com">Email support</a></li><li><a href="https://discord.gg/RfzHaZznNZ" rel="noopener">Discord community</a></li><li><a href="https://apps.apple.com/developer/id6804358221" rel="noopener">App Store</a></li><li><a href="https://play.google.com/store/apps/developer?id=Sean+T+Lynch" rel="noopener">Google Play</a></li><li><a href="/updates/">Updates</a></li><li><a href="/guides/">Guides</a></li><li><a href="/press/">Press</a></li></ul></nav>
+    </div>
+    <div class="ft-bot"><span>&copy; 2026 Sean Lynch Games. This site counts visits without cookies.</span><a href="mailto:support@seanlynchgames.com">support@seanlynchgames.com</a></div>
+  </div>
+</footer>
+<script src="/js/a.js" defer></script>
+</body>
+</html>
