@@ -291,3 +291,15 @@ main{--acc:var(--acc-l)}
   .clip-t ol{font-size:21px;gap:14px}
 }
 .ans{border:2px solid var(--acc);border-radius:14px;padding:16px 18px}
+
+/* guides hub: store buttons per game, and compact cards on phones */
+.gg-dl{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+.gg-dl a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;border-radius:999px;background:var(--fg);color:var(--bg);font-weight:800;font-size:15px;text-decoration:none}
+.gg-dl a:hover,.gg-dl a:focus-visible{text-decoration:underline}
+html.ios .gg-dl .d-and,html.android .gg-dl .d-ios{display:none}
+@media (max-width:559.98px){
+  .gcards{grid-template-columns:minmax(0,1fr);gap:10px}
+  .gcards a{flex-direction:row;align-items:center}
+  .gcards img{flex:none;width:112px;height:auto;align-self:center}
+  .gcards span{padding:10px 14px;font-size:15px}
+}

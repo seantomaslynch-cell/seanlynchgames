@@ -7,7 +7,7 @@
   var t = new Date(), m = (location.search.match(/[?&]holiday=(xmas|ny|off)\b/) || [])[1];
   if (!m && t >= new Date(2026, 11, 23) && t < new Date(2027, 0, 5)) m = t < new Date(2026, 11, 31) ? 'xmas' : 'ny';
   if (m && m !== 'off') { window.__holiday = m; after(function () { load('/js/holiday.js'); }); }
-  if (document.querySelector('.dlbox')) load('/js/getbar.js');
+  if (document.querySelector('.dlbox,.getrow')) load('/js/getbar.js');
 })();
 
 /* Site analytics: cookieless page views and store clicks to the shared PostHog project.
