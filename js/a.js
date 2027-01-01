@@ -43,6 +43,10 @@
     var u = a.href, store = /apps\.apple\.com/.test(u) ? 'app_store' : /play\.google\.com/.test(u) ? 'google_play' : /discord\.gg|discord\.com/.test(u) ? 'discord' : '';
     if (!store) return;
     var game = (u.match(/id(\d{9,})/) || [])[1] || (u.match(/[?&]id=([\w.]+)/) || [])[1] || '';
-    send(store === 'discord' ? 'discord_click' : 'store_click', { store: store, target: game, section: (a.closest('section[id]') || {}).id || '' });
+    /* where on the page the tap was: bar, top box, later box, clip, game page buttons, footer, menu or text */
+    var box = a.closest('.dlbox');
+    var place = a.closest('.getbar') ? 'bar' : a.closest('.clip') ? 'clip' : box ? (box === document.querySelector('.dlbox') ? 'box-top' : 'box-end')
+      : a.closest('.getrow,.stores') ? 'buttons' : a.closest('footer') ? 'footer' : a.closest('header,nav') ? 'menu' : 'text';
+    send(store === 'discord' ? 'discord_click' : 'store_click', { store: store, target: game, section: (a.closest('section[id]') || {}).id || '', placement: place });
   }, true);
 })();

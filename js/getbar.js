@@ -1,5 +1,5 @@
 /* One "Get the game" button at the bottom of the screen on phones, for guides, articles and game pages.
-   Built from the first download box, or from the store buttons of a game page. It hides while one of them is in view. */
+   Built from the first download box, or from the store buttons of a game page. It hides only while store buttons are fully on screen, so a cut-off button never leaves a phone without one. */
 (function () {
   var d = document, box = d.querySelector('.dlbox') || d.querySelector('.getrow'), ua = navigator.userAgent || '';
   if (!box || d.querySelector('.bar') || !('IntersectionObserver' in window)) return;
@@ -30,12 +30,13 @@
   var io = new IntersectionObserver(function (es2) {
     es2.forEach(function (e) {
       var k = seen.indexOf(e.target);
-      if (e.isIntersecting && k < 0) seen.push(e.target);
-      if (!e.isIntersecting && k >= 0) seen.splice(k, 1);
+      var on = e.target.className === 'site-foot' ? e.isIntersecting : e.intersectionRatio >= .99;
+      if (on && k < 0) seen.push(e.target);
+      if (!on && k >= 0) seen.splice(k, 1);
     });
     var hide = seen.length > 0;
     bar.classList.toggle('off', hide);
     bar.inert = hide;
-  });
-  [].slice.call(d.querySelectorAll('.dlbox,.getrow,.site-foot')).forEach(function (n) { io.observe(n); });
+  }, { threshold: [0, .99] });
+  [].slice.call(d.querySelectorAll('.dl-b,.getrow .stores,.site-foot')).forEach(function (n) { io.observe(n); });
 })();

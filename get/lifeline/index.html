@@ -12,6 +12,14 @@
   var to='https://seanlynchgames.com/lifeline/';
   if(/iPhone|iPad|iPod/.test(u)) to='https://apps.apple.com/app/apple-store/id6806907577?pt=129118166&ct=golink&mt=8';
   else if(/Android/.test(u)) to='https://play.google.com/store/apps/details?id=com.lifelinesimulator.game&referrer=utm_source%3Dseanlynchgames%26utm_medium%3Dsite%26utm_campaign%3Dlifeline';
+  /* a scan of the code on the site: one cookieless event, skipped for Do Not Track, like js/a.js */
+  if(/[?&]s=qr\b/.test(location.search)){
+    to=to.replace('ct=golink','ct=site-qr').replace('utm_medium%3Dsite','utm_medium%3Dqr');
+    var n=navigator;
+    if(/^(www\.)?seanlynchgames\.com$/.test(location.hostname)&&n.doNotTrack!=='1'&&n.globalPrivacyControl!==true&&!/bot|crawl|spider|lighthouse|headless/i.test(u)){
+      try{n.sendBeacon('https://us.i.posthog.com/i/v0/e/',new Blob([JSON.stringify({api_key:'phc_ptdyYR8BHGJyQxNMXJ7uAKKnEjpG7gnY3o5MBazzZcyX',event:'qr_scan',timestamp:new Date().toISOString(),properties:{app:'seanlynchgames-site',distinct_id:'v_'+Math.random().toString(36).slice(2)+Date.now().toString(36),$pathname:location.pathname,$process_person_profile:false,platform:/iPhone|iPad|iPod/.test(u)?'ios':/Android/.test(u)?'android':'desktop'}})],{type:'text/plain'}));}catch(e){}
+    }
+  }
   location.replace(to);
 })();
 </script>
