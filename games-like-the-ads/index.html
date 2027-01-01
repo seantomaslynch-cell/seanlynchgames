@@ -24,6 +24,7 @@
 <link rel="preload" href="/fonts/hanken-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/game.css">
+<link rel="stylesheet" href="/css/play.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Games that actually play like the ads (and 9 that do not)", "description": "Real games that play like the ads you see, matched to the ad. Plus what Kingshot, Township, Hero Wars, Gardenscapes and others really are.", "url": "https://seanlynchgames.com/games-like-the-ads/", "author": {"@type": "Person", "@id": "https://seanlynchgames.com/about/#sean", "name": "Sean Lynch", "url": "https://seanlynchgames.com/about/"}, "publisher": {"@type": "Organization", "name": "Sean Lynch Games", "url": "https://seanlynchgames.com/"}, "datePublished": "2026-12-23", "dateModified": "2027-01-01", "image": "https://seanlynchgames.com/img/og-gatecrash-army.jpg"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a game like the Township ads?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Little Farm Story, My Mini Mart and Farm Land have you grow food, carry it and sell it, like the farm stand in the Township ads. In Township itself, players say that part ends after about 12 levels."}}, {"@type": "Question", "name": "Which game is least like its ads?", "acceptedAnswer": {"@type": "Answer", "text": "In my count of 19 games, Whiteout Survival. In 59% of its newest 500 written US App Store reviews, the writer says the game is not like the ads."}}, {"@type": "Question", "name": "Is there a game that is actually like the ads?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Gatecrash Army, Mob Control and Count Masters all play the gate and crowd idea from the ads as the main game."}}, {"@type": "Question", "name": "What is the game where your army runs through gates?", "acceptedAnswer": {"@type": "Answer", "text": "Many games advertise it. Gatecrash Army is built around it: you steer a squad through gates, grow it and fight a giant boss at the end of the stage."}}, {"@type": "Question", "name": "Why do game ads show a different game?", "acceptedAnswer": {"@type": "Answer", "text": "The ad is there to get a click, and a simple mini-game does that well. Often the mini-game does exist inside, but only as a small part."}}, {"@type": "Question", "name": "Is Gatecrash Army free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is free to download on iPhone and Android and plays offline. The shop sells coins, and coins buy upgrades you can also earn by playing."}}]}</script>
 </head>
@@ -66,6 +67,36 @@
 </tbody></table></div>
   </div>
 </section>
+<!-- play -->
+<section class="sec play" id="which-gate" aria-labelledby="h-play">
+  <div class="wrap">
+    <h2 id="h-play">Which gate would you choose?</h2>
+    <p class="play-in">Pick one and watch what happened.</p>
+    <div class="gs" id="fire-rate" data-demo="gate-fire-rate">
+      <div class="gs-v"><img src="/img/play/gate-2.webp" alt="Gatecrash Army, level 12: 42 soldiers run toward a plus 20 percent fire rate gate on the left and a plus 22 gate on the right." width="390" height="692" loading="lazy" decoding="async"></div>
+      <div>
+      <h3>42 soldiers: fire faster, or plus 22?</h3>
+      <p>Level 12. One gate makes every soldier fire 20% faster. The other adds 22 soldiers.</p>
+      <div class="ch2">
+        <details name="g2" data-choice="rate" data-clip="/img/play/gate-2-a" data-alt="The squad takes the fire rate gate and stays at 42 soldiers. Gameplay, no sound.">
+          <summary>Fire 20% faster</summary>
+          <div class="r"><p class="big">Still 42 soldiers, but every gun is faster.</p><p>The squad stayed smaller for most of the level: 140 before the last gate, against 192 on the other road.</p><p>At the boss: <b>235 soldiers</b>. The boss fell in about 3.2 seconds.</p></div>
+        </details>
+        <details name="g2" data-choice="plus" data-clip="/img/play/gate-2-b" data-alt="The squad takes plus 22 and goes from 42 to 64 soldiers. Gameplay, no sound.">
+          <summary>Plus 22</summary>
+          <div class="r"><p class="big">42 soldiers became 64.</p><p>That lead grew to 192 before the last gate. Then both roads hit the 250 soldier limit, so the extra men stopped counting.</p><p>At the boss: <b>227 soldiers</b>. The boss fell in about 3.8 seconds.</p></div>
+        </details>
+      </div>
+      <p class="why" data-after><b>Why:</b> It was close, and both won. More soldiers help early. Faster guns keep helping after your squad hits the 250 limit.</p>
+      <div class="play-b" hidden><button type="button" data-again>Try the other one</button><button type="button" data-share="/which-gate/#fire-rate" data-text="Which gate would you choose?">Share this one</button></div>
+      <div class="dl-b"><a class="dl-a" href="https://apps.apple.com/app/apple-store/id6814354738?pt=129118166&amp;ct=site-play&amp;mt=8" rel="noopener" aria-label="Get Gatecrash Army on the App Store">App Store</a><a class="dl-a" href="https://play.google.com/store/apps/details?id=com.seanlynch.gatecrasharmy&amp;referrer=utm_source%3Dseanlynchgames%26utm_medium%3Dplay%26utm_campaign%3Dgatecrash-army" rel="noopener" aria-label="Get Gatecrash Army on Google Play">Google Play</a></div>
+      <p class="gl-p"><a href="/which-gate/">Try the other gates</a></p>
+      </div>
+    </div>
+    <p class="play-n">Real footage from Gatecrash Army 1.0.42, my own game. I played each level twice from the same start and changed only this gate. A small program steered, and it took the better gate everywhere else. Your own run will differ a little.</p>
+  </div>
+</section>
+<!-- /play -->
 <!-- clip -->
 <section class="sec clip" aria-labelledby="h-clip">
   <div class="wrap">
@@ -170,6 +201,7 @@
   </div>
 </footer>
 <script src="/js/a.js" defer></script>
+<script src="/js/play.js" defer></script>
 <script src="/js/clip.js" defer></script>
 </body>
 </html>

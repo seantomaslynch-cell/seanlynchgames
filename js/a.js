@@ -37,6 +37,8 @@
     } catch (e) {}
   }
   send('$pageview');
+  /* the playable demos (js/play.js): seen, choice made, result seen. No text, no ids. */
+  document.addEventListener('slg', function (e) { var x = e.detail || {}; if (/^play_(seen|choice|result)$/.test(x.name)) send(x.name, { demo: x.demo, choice: x.choice, first: !!x.first }); });
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest && e.target.closest('a[href]');
     if (!a) return;
@@ -45,7 +47,7 @@
     var game = (u.match(/id(\d{9,})/) || [])[1] || (u.match(/[?&]id=([\w.]+)/) || [])[1] || '';
     /* where on the page the tap was: bar, top box, later box, clip, game page buttons, footer, menu or text */
     var box = a.closest('.dlbox');
-    var place = a.closest('.getbar') ? 'bar' : a.closest('.clip') ? 'clip' : box ? (box === document.querySelector('.dlbox') ? 'box-top' : 'box-end')
+    var place = a.closest('.getbar') ? 'bar' : a.closest('.play') ? 'play' : a.closest('.pk') ? 'pick' : a.closest('.clip') ? 'clip' : box ? (box === document.querySelector('.dlbox') ? 'box-top' : 'box-end')
       : a.closest('.getrow,.stores') ? 'buttons' : a.closest('footer') ? 'footer' : a.closest('header,nav') ? 'menu' : 'text';
     send(store === 'discord' ? 'discord_click' : 'store_click', { store: store, target: game, section: (a.closest('section[id]') || {}).id || '', placement: place });
   }, true);

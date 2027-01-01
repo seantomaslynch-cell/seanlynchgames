@@ -27,6 +27,7 @@
 <link rel="preload" href="/fonts/hanken-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/game.css">
+<link rel="stylesheet" href="/css/play.css">
 <style>html.ios .stores .store[href*="play.google.com"],html.android .stores .store[href*="apple.com"]{display:none}</style>
 </head>
 <body>
@@ -80,6 +81,36 @@
   </div>
 </section>
 <!-- /clip -->
+<!-- play -->
+<section class="sec play" id="trade" aria-labelledby="h-trade">
+  <div class="wrap" data-demo="trade-lafferty">
+    <h2 id="h-trade">Would you take this trade?</h2>
+    <p class="play-in">This is a real offer from Hardwood GM. You run the Chicago Ironworks, a made-up team. It is day 13, you are 1-3, and Denver calls. Your two best players are Corey Granger (86, age 21) and Clarence Toussaint (82, age 23).</p>
+    <div class="tr2">
+      <div><h3>You send</h3><p><b>Brady Lafferty</b>, point guard, age 23</p><p>Rated 72 now, with a ceiling of 87</p><p>$34.0M a year, 2 years left</p></div>
+      <div><h3>You get</h3><p><b>Denver&#x27;s 2028 first-round pick</b></p><p><b>Terrell Wiggins</b>, small forward, age 24</p><p>Rated 63, with a ceiling of 70. $22.7M a year, 4 years left</p></div>
+    </div>
+    <p>Your payroll is $214.4M. The luxury tax starts at $200.4M.</p>
+    <div class="ch2">
+      <details name="tr" data-choice="accept">
+        <summary>Take the trade</summary>
+        <div class="r"><p class="big">You save $11.3M and lose your point guard.</p>
+        <table><tbody><tr><th scope="row">Payroll</th><td>$203.1M. Still $2.7M over the tax line.</td></tr><tr><th scope="row">Team rating</th><td>72, the same as before</td></tr><tr><th scope="row">New need</th><td>Guard depth. Only two guards are left in your top eight.</td></tr><tr><th scope="row">The catch</th><td>Wiggins is owed money for 4 years. Lafferty had 2.</td></tr></tbody></table></div>
+      </details>
+      <details name="tr" data-choice="decline">
+        <summary>Turn it down</summary>
+        <div class="r"><p class="big">You keep a 23-year-old who could reach 87.</p>
+        <table><tbody><tr><th scope="row">Payroll</th><td>$214.4M. That is $14.0M over the tax line.</td></tr><tr><th scope="row">Team rating</th><td>72</td></tr><tr><th scope="row">Needs</th><td>None listed. You have three guards in your top eight.</td></tr><tr><th scope="row">The catch</th><td>You pay star money for a 72 while you wait, and his deal ends in 2 years.</td></tr></tbody></table></div>
+      </details>
+    </div>
+    <p class="why" data-after><b>What the game says:</b> fair value. It scores Lafferty at 24.3 and the pick at 23.9, so nearly all of what you get back is the pick. Wiggins counts for almost nothing.</p>
+    <p data-after>Take it if the tax bill worries you and you trust your scouting. Turn it down if you want to win with Granger and Toussaint now. Nobody knows yet where a 2028 pick will land, and <a href="/guides/hardwood-gm-draft-pick-success-rate/">only the first few picks often become stars</a>.</p>
+    <div class="play-b" hidden><button type="button" data-again>Try the other one</button><button type="button" data-share="/hardwood-gm/#trade" data-text="Would you take this trade?">Share this one</button></div>
+    <div class="dl-b"><a class="dl-a" href="https://apps.apple.com/app/apple-store/id6807935019?pt=129118166&amp;ct=site-play&amp;mt=8" rel="noopener" aria-label="Get Hardwood GM on the App Store">App Store</a><a class="dl-a" href="https://play.google.com/store/apps/details?id=com.hardwoodgm.app&amp;referrer=utm_source%3Dseanlynchgames%26utm_medium%3Dplay%26utm_campaign%3Dhardwood-gm" rel="noopener" aria-label="Get Hardwood GM on Google Play">Google Play</a></div>
+    <p class="play-n">From Hardwood GM 2.22.0. The offer, ratings, payroll and values are the game&#x27;s own numbers. I have left out who would win more games, because the game does not predict that. All teams and players are fictional.</p>
+  </div>
+</section>
+<!-- /play -->
 <section class="shots" aria-labelledby="h-shots">
   <h2 class="sr" id="h-shots">Screenshots</h2>
   <div class="strip wrap" role="region" aria-label="Hardwood GM screenshots" tabindex="0">
@@ -179,6 +210,7 @@
   </div>
 </footer>
 <script src="/js/a.js" defer></script>
+<script src="/js/play.js" defer></script>
 <script src="/js/clip.js" defer></script>
 </body>
 </html>

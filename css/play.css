@@ -1,0 +1,42 @@
+/* The two playable demos: "Which gate would you choose?" and "Would you take this trade?".
+   Each choice is a <details>, so it works with touch, keyboard and no JavaScript. js/play.js adds the clips. */
+.play [hidden]{display:none}
+.play .play-b[hidden]{display:none}
+.play .wrap{max-width:980px}
+.play h2,.play h1{margin-bottom:10px}
+.play-in{max-width:62ch}
+.gs{display:grid;gap:20px;margin-top:26px;scroll-margin-top:20px}
+.gs+.gs{margin-top:52px;padding-top:40px;border-top:1px solid var(--line)}
+.gs-v{position:relative;width:min(250px,64vw);margin:0 auto;border-radius:22px;overflow:hidden;background:#101418;aspect-ratio:390/693}
+.gs-v img,.gs-v video{display:block;width:100%;height:100%;object-fit:cover}
+.gs-v video{position:absolute;inset:0}
+.gs h3{margin:0 0 8px;font-size:22px}
+.ch2{display:grid;gap:12px;margin:16px 0}
+.ch2 details{border:2px solid var(--line);border-radius:14px;background:var(--surface)}
+.ch2 summary{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:10px 16px;border-radius:12px;background:var(--tb);color:var(--tf);font-size:19px;font-weight:800;text-align:center;cursor:pointer;list-style:none;touch-action:manipulation}
+.ch2 summary::-webkit-details-marker{display:none}
+.ch2 summary:hover{filter:brightness(1.1)}
+.ch2 summary:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+.ch2 details[open]{border-color:var(--acc)}
+.ch2 .r{padding:14px 16px 16px}
+.ch2 .r>*{margin:0 0 10px}
+.ch2 .r>:last-child{margin-bottom:0}
+.ch2 .big{font-size:21px;font-weight:800;line-height:1.3}
+.play .why{border-left:4px solid var(--acc);padding-left:14px}
+.play-b{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.play-b button{min-height:48px;padding:8px 18px;border:2px solid var(--fg);border-radius:999px;background:transparent;color:var(--fg);font:inherit;font-weight:800;cursor:pointer;touch-action:manipulation}
+.play-b button:hover{text-decoration:underline}
+.play-b button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.play-n{color:var(--muted);font-size:15px}
+.play .dl-b{margin-top:14px}
+.tr2{display:grid;gap:14px;margin:18px 0}
+.tr2>div{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:14px 16px}
+.tr2 h3{margin:0 0 8px;font-size:17px}
+.tr2 p{margin:0 0 8px}.tr2 p:last-child{margin:0}
+.ch2 table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.ch2 td,.ch2 th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+@media (min-width:600px){.tr2{grid-template-columns:1fr 1fr}}
+@media (min-width:760px){
+  .gs{grid-template-columns:300px minmax(0,1fr);gap:clamp(36px,6vw,72px);align-items:start}
+  .gs-v{margin:0;width:300px}
+}

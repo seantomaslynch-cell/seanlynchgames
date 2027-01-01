@@ -310,3 +310,24 @@ html.ios .gg-dl .d-and,html.android .gg-dl .d-ios{display:none}
   .gcards img{flex:none;width:112px;height:auto;align-self:center}
   .gcards span{padding:10px 14px;font-size:15px}
 }
+
+/* comparison pages: filter buttons (js/filter.js) and "pick it if" cards */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.chips button{min-height:44px;padding:8px 16px;border:2px solid var(--line);border-radius:999px;background:var(--surface);color:var(--fg);font:inherit;font-size:16px;font-weight:700;cursor:pointer;touch-action:manipulation}
+.chips button[aria-pressed=true]{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+.chips button[aria-pressed=true]::before{content:"\2713\00a0"}
+.chips button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.chips-n{margin:0 0 12px;color:var(--muted);font-size:15px}
+.fits{display:grid;gap:14px;margin:20px 0}
+.fit{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:16px 18px}
+.fit h3{margin:0 0 8px;font-size:18px}
+.fit p{margin:0 0 6px;font-size:16px}.fit p:last-child{margin:0}
+.fit.own{border-color:var(--acc);border-width:2px}
+.fit .mine{display:inline-block;margin-left:6px;padding:2px 8px;border-radius:999px;background:var(--tb);color:var(--tf);font-size:13px;font-weight:800;vertical-align:middle}
+@media (min-width:700px){.fits{grid-template-columns:1fr 1fr}}
+
+/* two store buttons on a very narrow phone leave no room for the name */
+@media (max-width:359px){.getbar:has(.dl-a+.dl-a) b{display:none}.getbar .dl-a+.dl-a{margin-left:0}.getbar .dl-a{flex:1}}
+
+/* very large text: let the download box and email links wrap instead of running off the screen */
+@media (max-width:899px){.dl-b{flex-wrap:wrap}.dl-t,.dl-b{min-width:0}.dlbox{overflow-wrap:anywhere}a[href^="mailto:"]{overflow-wrap:anywhere;min-width:0;max-width:100%}}
