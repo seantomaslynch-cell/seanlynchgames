@@ -355,3 +355,118 @@ html.ios .gg-dl .d-and,html.android .gg-dl .d-ios{display:none}
 .bars li>i{width:calc((100% - 4em)*var(--n))}.bars li>b{margin-left:calc((100% - 4em)*var(--n) + 8px)}
 .gg-h{flex-wrap:wrap;overflow-wrap:anywhere}.gg-h>span{flex:1 1 4em}
 @media (max-width:559.98px){.gcards a{flex-wrap:wrap}.gcards span{flex:1 1 9em;min-width:0}}
+
+/* ---------- article layout (main.art): answer first, gameplay beside the store buttons, tables that become cards on phones ---------- */
+.art{--read:68ch}
+.art .sec{padding-block:clamp(26px,4vw,56px)}
+.art .sec+.sec,.art .reel+.sec{padding-top:0}
+.art .sec h2{font-size:clamp(29px,3.4vw,42px);line-height:1;margin-bottom:14px;text-wrap:balance}
+.art .sec h1{font-size:clamp(33px,4.6vw,60px);line-height:.96;margin-bottom:12px;text-wrap:balance}
+.art .wrap>p,.art .more-in>p,.art .gl li,.art .fit p{max-width:var(--read);line-height:1.58}
+.art .wrap>p,.art .more-in>p{margin:0 0 14px}
+.art .sec h3{max-width:var(--read);margin:22px 0 6px;font-size:20px;line-height:1.25}
+.art .gl{max-width:var(--read);border-top:0}
+.art .gl li{font-weight:500;padding-block:11px}
+.art .gl li:last-child{border-bottom:0}
+.art-top{padding-top:10px}
+.art .art-top .chip{margin:0;font-size:15px}
+.art .chip a{display:inline-flex;align-items:center;min-height:44px}
+.art .by{margin:0 0 12px;font-size:14px}
+.art .wrap>p.lead{font-size:clamp(18px,1.7vw,21px);line-height:1.45;font-weight:500;margin-bottom:18px}
+.more-in{margin-top:4px}.more-in>:last-child{margin-bottom:0}
+/* gameplay card: tap the picture to watch, buttons stay beside it */
+.dlbox.pc{display:flex;flex-wrap:wrap;gap:14px;align-items:stretch;padding:12px;margin:0 0 18px;border-width:1px;border-color:var(--line)}
+.pc-v{position:relative;flex:0 0 116px;min-height:216px;border-radius:12px;overflow:hidden;background:#0b0d10;color:#fff;text-decoration:none}
+.dlbox .pc-v img,.pc-v video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:0;box-shadow:none}
+.pc-v span{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;gap:4px;min-height:44px;padding:6px 4px;background:rgba(11,13,16,.84);font-size:14px;font-weight:800;line-height:1.15;text-align:center}
+.pc-v span svg{flex:none}
+.pc-v:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.pc-m{flex:1 1 7.4em;min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.pc-h{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.dlbox .pc-h>img{width:44px;height:44px;border-radius:11px;flex:none}
+.pc .dl-t{display:contents}
+.pc .dl-t b{flex:1 1 4.4em;min-width:0;font-size:21px}
+.pc .dl-t span{flex:1 1 100%;margin:0;font-size:15px;line-height:1.35}
+.pc .dl-b{display:flex;flex-flow:column;flex:none;gap:8px}
+.pc .dl-a{flex:none;min-height:46px;padding:8px 10px;text-align:center}
+.pc.on .pc-v{flex:0 0 min(100%,270px);height:auto;aspect-ratio:540/1168;margin-inline:auto}
+.pc.on .pc-v span{display:none}
+.pc.on .pc-m{flex-basis:100%}
+/* real screens with captions */
+.reel .wrap>.reel-n{margin:0 0 10px;font-size:15px;color:var(--muted);font-weight:600;max-width:none}
+.reel .strip{gap:14px;scroll-snap-type:x proximity;padding-bottom:6px}
+.reel .strip figure{flex:0 0 min(200px,62vw);margin:0;scroll-snap-align:start}
+.shots.sm.reel .strip img,.see img{display:block;width:100%;height:auto;border-radius:12px;background:#0b0d10}
+.reel figcaption,.see figcaption{margin-top:8px;font-size:15px;line-height:1.4;color:var(--muted)}
+.see{margin:0 0 18px;max-width:240px}
+/* contents menu */
+.toc{margin-top:16px;border-block:1px solid var(--line);max-width:var(--read)}
+.toc summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;font-weight:800;cursor:pointer;list-style:none}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary::after{content:"+";font-size:24px;line-height:1;color:var(--acc)}
+.toc[open] summary::after{content:"\2212"}
+.toc summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.toc ol{margin:0;padding:0 0 10px;list-style:none}
+.toc a{display:flex;align-items:center;min-height:44px;color:inherit;font-weight:600;text-decoration:none}
+.toc a:hover{text-decoration:underline;text-underline-offset:3px}
+.art h2[id]{scroll-margin-top:16px}
+/* related pages as a list */
+.nx{margin:0 0 14px;padding:0;list-style:none;border-top:1px solid var(--line);max-width:var(--read)}
+.nx li{border-bottom:1px solid var(--line)}
+.nx a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding:8px 0;color:inherit;font-weight:700;line-height:1.3;text-decoration:none}
+.nx a::after{content:"\2192";flex:none;color:var(--acc)}
+.nx a:hover,.nx a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+/* comparison tables: short figures fit as they are, wordy ones become one card per game on a phone. No script needed. */
+.cmp.fitt table{min-width:0}
+@media (max-width:699.98px){
+  .cmp.fitt{font-size:15px}.cmp.fitt th,.cmp.fitt td{padding:10px 8px}
+  .cmp.cards{border:0;overflow:visible;border-radius:0}
+  .cmp.cards table,.cmp.cards tbody{display:block;min-width:0;width:100%}
+  .cmp.cards thead{position:absolute;left:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .cmp.cards tbody tr{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0 0 10px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+  .cmp.cards tbody tr[hidden]{display:none}
+  .cmp.cards tbody tr.me,.cmp.cards tbody tr:has(.me){border:2px solid var(--acc);box-shadow:none}
+  .cmp.cards .me{box-shadow:none;background:transparent}
+  .cmp.cards tbody th,.cmp.cards tbody td{display:block;padding:0;border:0;overflow-wrap:break-word}
+  .cmp.cards tbody th{flex:1 0 100%;font-size:19px;font-weight:800;line-height:1.25}
+  .cmp.cards tbody td{flex:1 1 calc(50% - 7px);min-width:min(7.5em,100%);line-height:1.35}
+  .cmp.cards tbody td.w{flex-basis:100%}
+  .cmp.cards tbody td::before{content:attr(data-l);display:block;color:var(--muted);font-size:14px;font-weight:700;line-height:1.3}
+  .cmp.cards tbody td:empty{display:none}
+}
+@media (min-width:640px){.pc-v{flex-basis:150px;min-height:270px}.reel .strip figure{flex-basis:210px}}
+@media (min-width:700px){.see{float:right;margin:4px 0 20px 32px}.art .sec>.wrap:has(>.see){display:block;max-width:1200px}.art .sec>.wrap:has(>.see)>h2{position:static;margin-bottom:16px}}
+@media (min-width:1000px){
+  .art-top{padding-top:28px}
+  .art .sec.art-top>.wrap{display:grid;grid-template-columns:minmax(0,1fr) 400px;column-gap:64px;align-items:start;align-content:start;grid-template-rows:repeat(6,auto) 1fr}
+  .art .sec.art-top>.wrap>*{grid-column:1}
+  .art .sec.art-top>.wrap>h1{grid-row:auto;max-width:none;margin:0 0 14px}
+  .art .sec.art-top>.wrap>.dlbox{grid-column:2;grid-row:1/span 7;margin:8px 0 0;padding:16px}
+  .art .pc-v{flex-basis:170px;min-height:330px}
+  .art .pc .dl-qr{grid-template-columns:auto;justify-items:center;margin:0}
+  .shots.sm.reel .strip{justify-content:flex-start}
+}
+/* which game a demo came from */
+.from{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:20px}
+.from img{width:52px;height:52px;border-radius:13px;flex:none}
+.from p{flex:1 1 9em;min-width:0;margin:0}.from b{display:block;font-size:19px;line-height:1.2}.from span{display:block;color:var(--muted);line-height:1.4}
+/* game pages: the gameplay clip opens the page, beside the store buttons */
+.reel-h{margin:0 0 16px;font-family:"Archivo Headline",var(--display);font-variation-settings:"wdth" 62;font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:clamp(29px,3.4vw,42px);line-height:1}
+.sec.steps{padding-block:clamp(28px,4vw,56px)}.sec.steps>.wrap{display:block}
+.steps h2{font-size:clamp(29px,3.4vw,42px);line-height:1;margin-bottom:16px;text-wrap:balance}.steps .clip-t{max-width:68ch}.steps .clip-n{margin-top:12px}
+.hero-v{box-shadow:0 0 0 1px rgba(255,255,255,.25),0 24px 50px rgba(0,0,0,.35)}
+@media (max-width:899.98px){
+  .play-hero>.wrap{grid-template-columns:clamp(116px,40vw,210px) minmax(0,1fr);gap:16px;align-items:start;align-content:start;padding-block:22px 30px}
+  .play-hero .copy{display:contents}
+  .play-hero .lockup,.play-hero .title,.play-hero .pitch{grid-column:1/-1;margin-top:0}
+  .play-hero .title{font-size:clamp(42px,13vw,88px)}
+  .play-hero .title .h1-tag{margin-top:10px;font-size:19px}
+  .play-hero .stage{grid-column:1;grid-row:3/span 2}
+  .play-hero .getrow{grid-column:2;grid-row:3;margin:0;align-self:end}
+  .play-hero .stores{flex-direction:column}
+  .play-hero .store img{max-width:100%;height:auto}
+  .play-hero .free{grid-column:2;grid-row:4;margin:0;font-size:15px}
+  .play-hero .hero-v{width:100%;padding:6px;border-radius:26px}.play-hero .hero-v video{border-radius:21px}
+  .play-hero .clip-b{right:50%;bottom:50%;transform:translate(50%,50%);width:60px;height:60px}
+  .play-hero .clip-b.on{right:8px;bottom:8px;transform:none;width:44px;height:44px;opacity:.8}
+}

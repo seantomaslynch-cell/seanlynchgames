@@ -39,7 +39,7 @@
 </div>
 
 <main id="main" class="gp-gg" tabindex="-1">
-<section class="chapter ch-gg" aria-labelledby="h-game">
+<section class="chapter play-hero ch-gg" aria-labelledby="h-game">
   <svg class="motif" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
     <path d="M100 0V800M200 0V800M300 0V800M400 0V800M500 0V800M600 0V800M700 0V800M800 0V800M900 0V800M1000 0V800M1100 0V800"/>
     <path d="M90 150h20M90 250h20M90 350h20M90 450h20M90 550h20M90 650h20M290 150h20M290 250h20M290 350h20M290 450h20M290 550h20M290 650h20M490 150h20M490 250h20M490 350h20M490 450h20M490 550h20M490 650h20M690 150h20M690 250h20M690 350h20M690 450h20M690 550h20M690 650h20M890 150h20M890 250h20M890 350h20M890 450h20M890 550h20M890 650h20M1090 150h20M1090 250h20M1090 350h20M1090 450h20M1090 550h20M1090 650h20" stroke-width="3"/>
@@ -59,32 +59,32 @@
       <p class="free">Free on iPhone and Android<span class="rt" data-asid="6807910129">&#9733; 4.7 on the App Store (20 ratings)</span></p>
     </div>
     <div class="stage">
-      <figure class="scene"><img src="/img/scenes/t-gg.webp" alt="Gridiron GM on a phone: a team office screen with a getting started checklist and a Start the season button." decoding="async" fetchpriority="high" width="532" height="1005"></figure>
+      <figure class="phone hero-v">
+      <video data-tap src="/img/clips/gridiron-gm.mp4" poster="/img/clips/gridiron-gm.webp" width="540" height="1168" preload="none" muted loop playsinline controls aria-label="Gridiron GM gameplay: a Week 1 football game on the live field view, with two touchdowns and an interception. No sound."></video>
+      <button class="clip-b" type="button" hidden data-play="Play the gameplay clip" data-pause="Pause the gameplay clip"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path class="i-play" d="M7 4.5v15l12-7.5z"/><path class="i-pause" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
+    </figure>
     </div>
   </div>
 </section>
 <!-- clip -->
-<section class="sec clip" aria-labelledby="h-clip">
+<section class="sec steps" aria-labelledby="h-clip">
   <div class="wrap">
-    <figure class="phone">
-      <video src="/img/clips/gridiron-gm.mp4" poster="/img/clips/gridiron-gm.webp" width="540" height="1168" preload="none" muted loop playsinline controls aria-label="Gridiron GM gameplay: a Week 1 football game on the live field view, with two touchdowns and an interception. No sound."></video>
-      <button class="clip-b" type="button" hidden data-play="Play the gameplay clip" data-pause="Pause the gameplay clip"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path class="i-play" d="M7 4.5v15l12-7.5z"/><path class="i-pause" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
-    </figure>
+    
     <div class="clip-t">
       <h2 id="h-clip">Run the team, then watch it play</h2>
       <ol><li>Tap Play and your team takes the field.</li><li>Watch every play, or only the key moments.</li><li>Your chance to win moves with each snap.</li></ol>
-      <p class="clip-n">Real gameplay, 20 seconds, no sound.</p>
+      <p class="clip-n">The clip at the top is real gameplay, 20 seconds, no sound.</p>
     </div>
   </div>
 </section>
 <!-- /clip -->
-<section class="shots" aria-labelledby="h-shots">
-  <h2 class="sr" id="h-shots">Screenshots</h2>
-  <div class="strip wrap" role="region" aria-label="Gridiron GM screenshots" tabindex="0">
-    <img src="/img/shots/gg-1.webp" srcset="/img/shots/gg-1-420.webp 420w, /img/shots/gg-1.webp 600w" sizes="(min-width:900px) 270px, 240px" alt="Live drive: fourth and three, your call" width="600" height="1300" loading="lazy" decoding="async">
-    <img src="/img/shots/gg-2.webp" srcset="/img/shots/gg-2-420.webp 420w, /img/shots/gg-2.webp 600w" sizes="(min-width:900px) 270px, 240px" alt="League rivals screen with head-to-head records" width="600" height="1300" loading="lazy" decoding="async">
-    <img src="/img/shots/gg-3.webp" srcset="/img/shots/gg-3-420.webp 420w, /img/shots/gg-3.webp 600w" sizes="(min-width:900px) 270px, 240px" alt="Winning the Crown Game, 27 to 24" width="600" height="1300" loading="lazy" decoding="async">
-    <img src="/img/shots/gg-4.webp" srcset="/img/shots/gg-4-420.webp 420w, /img/shots/gg-4.webp 600w" sizes="(min-width:900px) 270px, 240px" alt="Big board for the draft, with a rating range for every prospect" width="600" height="1300" loading="lazy" decoding="async">
+<section class="shots sm reel" aria-labelledby="h-shots">
+  <div class="wrap"><h2 class="reel-h" id="h-shots">See what you do</h2></div>
+  <div class="strip wrap" role="region" aria-label="Gridiron GM screens, scroll sideways" tabindex="0">
+    <figure><img src="/img/real/gg-trade.webp" alt="Gridiron GM: trade screen that says not enough and suggests adding a seventh-round pick" width="400" height="600" loading="lazy" decoding="async"><figcaption>The AI tells you what would make it say yes.</figcaption></figure>
+    <figure><img src="/img/real/gg-draft.webp" alt="Gridiron GM: draft big board with a rating range for each prospect" width="400" height="600" loading="lazy" decoding="async"><figcaption>Every prospect is a range, not a number.</figcaption></figure>
+    <figure><img src="/img/real/gg-offer.webp" alt="Gridiron GM: contract offer to a free agent, with sliders and a note that he signs immediately" width="400" height="600" loading="lazy" decoding="async"><figcaption>Set the salary, the years and the guarantee.</figcaption></figure>
+    <figure><img src="/img/real/gg-owner.webp" alt="Gridiron GM: owner screen with job standing marked Watched and three goals" width="400" height="600" loading="lazy" decoding="async"><figcaption>Your owner sets goals and watches them.</figcaption></figure>
   </div>
 </section>
 

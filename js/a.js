@@ -38,7 +38,7 @@
   }
   send('$pageview');
   /* the playable demos (js/play.js): seen, choice made, result seen. No text, no ids. */
-  document.addEventListener('slg', function (e) { var x = e.detail || {}; if (/^play_(seen|choice|result)$/.test(x.name)) send(x.name, { demo: x.demo, choice: x.choice, first: !!x.first }); });
+  document.addEventListener('slg', function (e) { var x = e.detail || {}; if (/^(play_(seen|choice|result)|clip_play)$/.test(x.name)) send(x.name, { demo: x.demo, choice: x.choice, first: !!x.first }); });
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest && e.target.closest('a[href]');
     if (!a) return;

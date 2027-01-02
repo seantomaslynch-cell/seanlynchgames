@@ -36,15 +36,17 @@
 </header>
 </div>
 
-<main id="main" class="gp-de" tabindex="-1">
-<section class="sec wide">
+<main id="main" class="gp-de art" tabindex="-1">
+<section class="sec wide art-top">
   <div class="wrap">
     <p class="chip"><a href="/guides/">Guides</a></p>
     <h1>DiamondEdge NBA player props guide</h1>
     <p class="by">By <a href="/about/">Sean Lynch</a>. Updated November 27, 2026.</p>
-    <p>DiamondEdge is an AI research app for player props, and the NBA is one of its sports. This guide explains how the NBA side works: the eight markets, why the model starts with minutes, what it does with back-to-backs and injured teammates, and which markets show a chance at all. For how the main rating works, read the <a href="/guides/diamondedge-ai-hit-chance/">AI Hit Chance guide</a>. For splits and trends, see <a href="/guides/diamondedge-matchups-and-trends/">how to read matchups and trends</a>. For football, see the <a href="/guides/diamondedge-football-props/">NFL and college football guide</a>. This page sticks to what is specific to the NBA.</p>
+    <p class="lead">DiamondEdge is an AI research app for player props, and the NBA is one of its sports.</p>
     <!-- dlbox -->
     <div class="dlbox"><img src="/img/diamondedge-144.webp" alt="" width="72" height="72"><div class="dl-t"><b>Dia<wbr>mond<wbr>Edge</b><span>Free to download sports analytics: matchups, trends and breakdowns.</span></div><div class="dl-b"><a class="dl-a" href="https://apps.apple.com/app/apple-store/id6804599830?pt=129118166&amp;ct=site-guide&amp;mt=8" rel="noopener">App Store</a><a class="dl-a" href="https://play.google.com/store/apps/details?id=com.getdiamondedge.app&amp;referrer=utm_source%3Dseanlynchgames%26utm_medium%3Dguide%26utm_campaign%3Dsite-guide" rel="noopener">Google Play</a></div><figure class="dl-qr"><img src="/img/qr/diamondedge.svg" alt="" width="84" height="84" loading="lazy" decoding="async"><figcaption>Scan with your phone</figcaption></figure></div>
+    <div class="more-in"><p>This guide explains how the NBA side works: the eight markets, why the model starts with minutes, what it does with back-to-backs and injured teammates, and which markets show a chance at all. For how the main rating works, read the <a href="/guides/diamondedge-ai-hit-chance/">AI Hit Chance guide</a>. For splits and trends, see <a href="/guides/diamondedge-matchups-and-trends/">how to read matchups and trends</a>. For football, see the <a href="/guides/diamondedge-football-props/">NFL and college football guide</a>. This page sticks to what is specific to the NBA.</p></div>
+    <details class="toc"><summary>On this page</summary><ol><li><a href="#the-nba-prop-markets">The NBA prop markets</a></li><li><a href="#minutes-come-first">Minutes come first</a></li><li><a href="#back-to-backs-and-teammates-out">Back-to-backs and teammates out</a></li><li><a href="#what-the-nba-chance-does-not-include">What the NBA chance does not include</a></li><li><a href="#which-nba-markets-show-a-chance">Which NBA markets show a chance</a></li><li><a href="#who-gets-a-rating">Who gets a rating</a></li><li><a href="#the-chance-you-see-is-blended-with-the-market">The chance you see is blended with the market</a></li><li><a href="#free-picks-and-graded-results">Free picks and graded results</a></li><li><a href="#what-is-free-and-what-needs-pro">What is free and what needs Pro</a></li><li><a href="#a-simple-way-to-read-an-nba-card">A simple way to read an NBA card</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#fine-print">Fine print</a></li><li><a href="#get-diamondedge">Get DiamondEdge</a></li></ol></details>
   </div>
 </section>
 <section class="shots sm" aria-label="DiamondEdge screenshots">
@@ -57,7 +59,7 @@
 </section>
 <section class="sec">
   <div class="wrap">
-    <h2>The NBA prop markets</h2>
+    <h2 id="the-nba-prop-markets">The NBA prop markets</h2>
     <ul class="gl">
       <li>Eight markets are covered: points, rebounds, assists, threes made, points plus rebounds plus assists, points plus rebounds, points plus assists, and rebounds plus assists.</li>
       <li>The first four are single stats. The last four are combos, which add two or three stats together. They suit players whose game spreads across the box score.</li>
@@ -69,7 +71,7 @@
 </section>
 <section class="sec">
   <div class="wrap">
-    <h2>Minutes come first</h2>
+    <h2 id="minutes-come-first">Minutes come first</h2>
     <ul class="gl">
       <li>The NBA chance starts with minutes, not points. The model estimates how long a player will be on the floor, then applies his rate for the stat per minute. Minutes times rate gives the expected value for the night.</li>
       <li>Both pieces are shrunk toward a steadier number. Recent games count more than older ones, and last season counts less. That keeps one hot or cold night from swinging the estimate.</li>
@@ -81,7 +83,7 @@
 </section>
 <section class="sec">
   <div class="wrap">
-    <h2>Back-to-backs and teammates out</h2>
+    <h2 id="back-to-backs-and-teammates-out">Back-to-backs and teammates out</h2>
     <p>Two pieces of game context are built into the NBA chance. Both come from data, never from a guess.</p>
     <ul class="gl">
       <li>Back-to-back: if the player's team also played the day before, the model trims his expected minutes by an amount the fit found in past seasons. The card says so in plain words, including the size of the trim.</li>
@@ -94,7 +96,7 @@
 </section>
 <section class="sec">
   <div class="wrap">
-    <h2>What the NBA chance does not include</h2>
+    <h2 id="what-the-nba-chance-does-not-include">What the NBA chance does not include</h2>
     <ul class="gl">
       <li>DiamondEdge states the limit on the card itself. The chance comes from the player's recent games, his minutes, back-to-backs and teammates ruled out.</li>
       <li>The opponent and the game's pace are not in it. Neither is any news that landed after the last injury list read.</li>
@@ -105,7 +107,7 @@
 </section>
 <section class="sec">
   <div class="wrap">
-    <h2>Which NBA markets show a chance</h2>
+    <h2 id="which-nba-markets-show-a-chance">Which NBA markets show a chance</h2>
     <ul class="gl">
       <li>A market only shows a chance if it passed an accuracy test first. The test is walk-forward: the model is fit on earlier games, then scored on later ones, month by month across the 2025-26 regular season, using constants fitted only on earlier games.</li>
       <li>To pass, the stated chance has to land within 3 points of the real hit rate in every 10-point bin that has 200 or more cases. That is checked at the main line and at the alternate lines.</li>
@@ -117,7 +119,7 @@
 </section>
 <section class="sec">
   <div class="wrap">
-    <h2>Who gets a rating</h2>
+    <h2 id="who-gets-a-rating">Who gets a rating</h2>
     <ul class="gl">
       <li>A player needs enough games before he gets a chance. With no data from last season, he needs 5 games this season. With last season behind him, he needs 2 games this season and at least 10 games from last season.</li>
       <li>He also needs an expected 18 minutes or more. Books post props for rotation regulars, and a bench player with a small role is not rated.</li>
@@ -128,7 +130,7 @@
 </section>
 <section class="sec">
   <div class="wrap">
-    <h2>The chance you see is blended with the market</h2>
+    <h2 id="the-chance-you-see-is-blended-with-the-market">The chance you see is blended with the market</h2>
     <ul class="gl">
       <li>On the public NBA board, the chance shown is a blend. It mixes the model's own chance with the books' no-vig chance, which is the books' price with the built-in margin removed.</li>
       <li>The weight on the books is learned from graded NBA results. It starts at 0.7 and is kept between 0.2 and 0.8.</li>
@@ -139,7 +141,7 @@
 </section>
 <section class="sec">
   <div class="wrap">
-    <h2>Free picks and graded results</h2>
+    <h2 id="free-picks-and-graded-results">Free picks and graded results</h2>
     <ul class="gl">
       <li>NBA includes a daily Free AI Pick. It is graded the next day, hit or miss, and the losses stay in the history. Free picks are not moved behind Pro and a losing pick is never hidden.</li>
       <li>Grading uses the final box score from the NBA data provider. A final game gives over, under or push at the line that was stored when the pick posted. A player who did not play gives a void.</li>
@@ -150,7 +152,7 @@
 </section>
 <section class="sec">
   <div class="wrap">
-    <h2>What is free and what needs Pro</h2>
+    <h2 id="what-is-free-and-what-needs-pro">What is free and what needs Pro</h2>
     <ul class="gl">
       <li>Free: tonight's NBA games and players on the board, the daily Free AI Pick, yesterday's graded picks, and the graded results page.</li>
       <li>Pro: every NBA line with its AI Hit Chance and the plain-English breakdown of why. NBA research is part of DiamondEdge Pro, and DiamondEdge shows a preview with locked cards to viewers without it.</li>
@@ -160,7 +162,7 @@
 </section>
 <section class="sec">
   <div class="wrap">
-    <h2>A simple way to read an NBA card</h2>
+    <h2 id="a-simple-way-to-read-an-nba-card">A simple way to read an NBA card</h2>
     <ul class="gl">
       <li>Start with the minutes line. If the write-up says his last 3 games are well off his longer average, the role may be moving.</li>
       <li>Check the back-to-back note and the teammates-out note. They tell you which context the model used.</li>
@@ -172,7 +174,7 @@
 </section>
 <section class="sec">
   <div class="wrap">
-    <h2>Common questions</h2>
+    <h2 id="common-questions">Common questions</h2>
     <h3>Which NBA prop markets does DiamondEdge cover?</h3>
     <p>Points, rebounds, assists, threes made, points plus rebounds plus assists, points plus rebounds, points plus assists, and rebounds plus assists.</p>
     <h3>Why do some NBA props show no chance?</h3>
@@ -185,7 +187,7 @@
 </section>
 <section class="sec">
   <div class="wrap">
-    <h2>Fine print</h2>
+    <h2 id="fine-print">Fine print</h2>
     <ul class="gl">
       <li>DiamondEdge does not accept wagers. No outcome is guaranteed, and this guide is about reading data, not about what to play. You must be 21 or older. If gambling stops being fun, call 1-800-GAMBLER.</li>
     </ul>
@@ -193,7 +195,7 @@
 </section>
 <section class="sec">
   <div class="wrap">
-    <h2>Get DiamondEdge</h2>
+    <h2 id="get-diamondedge">Get DiamondEdge</h2>
     <!-- dlbox -->
     <div class="dlbox"><img src="/img/diamondedge-144.webp" alt="" width="72" height="72" loading="lazy"><div class="dl-t"><b>Dia<wbr>mond<wbr>Edge</b><span>Free to download sports analytics: matchups, trends and breakdowns.</span></div><div class="dl-b"><a class="dl-a" href="https://apps.apple.com/app/apple-store/id6804599830?pt=129118166&amp;ct=site-guide-end&amp;mt=8" rel="noopener">App Store</a><a class="dl-a" href="https://play.google.com/store/apps/details?id=com.getdiamondedge.app&amp;referrer=utm_source%3Dseanlynchgames%26utm_medium%3Dguide_end%26utm_campaign%3Dsite-guide-end" rel="noopener">Google Play</a></div></div>
     <p>DiamondEdge is free on iPhone and Android. See the <a href="/diamondedge/">DiamondEdge page</a>, read the <a href="/guides/diamondedge-ai-hit-chance/">AI Hit Chance guide</a>, the <a href="/guides/diamondedge-matchups-and-trends/">matchups and trends guide</a> and the <a href="/guides/diamondedge-football-props/">football props guide</a>, or ask questions in the <a href="https://discord.gg/RfzHaZznNZ" rel="noopener">Discord</a>.</p>

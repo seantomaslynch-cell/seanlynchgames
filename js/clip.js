@@ -1,7 +1,7 @@
 /* Gameplay clip on the game pages. The video file loads only when it is about to be seen, plays without
    sound while on screen, and stops off screen. People who ask for less motion or less data press Play. */
 (function () {
-  var d = document, w = window, v = d.querySelector('.clip video'), b = d.querySelector('.clip-b');
+  var d = document, w = window, v = d.querySelector('.phone video'), b = d.querySelector('.clip-b');
   if (!v || !b) return;
   v.removeAttribute('controls'); v.muted = true; b.hidden = false;
   var calm = (w.matchMedia && w.matchMedia('(prefers-reduced-motion: reduce)').matches) || (navigator.connection && navigator.connection.saveData);

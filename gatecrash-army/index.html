@@ -39,7 +39,7 @@
 </div>
 
 <main id="main" class="gp-gc" tabindex="-1">
-<section class="chapter ch-gc" aria-labelledby="h-game">
+<section class="chapter play-hero ch-gc" aria-labelledby="h-game">
   <svg class="motif" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
     <defs><pattern id="chev" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M20 30L60 60L100 30M20 75L60 105L100 75" stroke-width="3"/></pattern></defs>
     <rect width="1200" height="800" fill="url(#chev)" stroke="none" style="stroke:currentColor"/>
@@ -59,32 +59,32 @@
       <p class="free">Free on iPhone and Android</p>
     </div>
     <div class="stage">
-      <figure class="scene"><img src="/img/scenes/t-gc.webp" alt="Gatecrash Army on a phone: a blue army running down a road toward math gates." decoding="async" fetchpriority="high" width="600" height="873"></figure>
+      <figure class="phone hero-v">
+      <video data-tap src="/img/clips/gatecrash-army.mp4" poster="/img/clips/gatecrash-army.webp" width="540" height="1168" preload="none" muted loop playsinline controls aria-label="Gatecrash Army gameplay: a crowd run through math gates, then a boss fight and the bonus stairs. No sound."></video>
+      <button class="clip-b" type="button" hidden data-play="Play the gameplay clip" data-pause="Pause the gameplay clip"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path class="i-play" d="M7 4.5v15l12-7.5z"/><path class="i-pause" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
+    </figure>
     </div>
   </div>
 </section>
 <!-- clip -->
-<section class="sec clip" aria-labelledby="h-clip">
+<section class="sec steps" aria-labelledby="h-clip">
   <div class="wrap">
-    <figure class="phone">
-      <video src="/img/clips/gatecrash-army.mp4" poster="/img/clips/gatecrash-army.webp" width="540" height="1168" preload="none" muted loop playsinline controls aria-label="Gatecrash Army gameplay: a crowd run through math gates, then a boss fight and the bonus stairs. No sound."></video>
-      <button class="clip-b" type="button" hidden data-play="Play the gameplay clip" data-pause="Pause the gameplay clip"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path class="i-play" d="M7 4.5v15l12-7.5z"/><path class="i-pause" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
-    </figure>
+    
     <div class="clip-t">
       <h2 id="h-clip">Ten soldiers in, an army out</h2>
       <ol><li>Steer to the better gate to grow your army.</li><li>Bring enough soldiers to beat the boss.</li><li>Climb the bonus stairs for extra coins.</li></ol>
-      <p class="clip-n">Real gameplay, 16 seconds, no sound.</p>
+      <p class="clip-n">The clip at the top is real gameplay, 16 seconds, no sound.</p>
     </div>
   </div>
 </section>
 <!-- /clip -->
-<section class="shots" aria-labelledby="h-shots">
-  <h2 class="sr" id="h-shots">Screenshots</h2>
-  <div class="strip wrap" role="region" aria-label="Gatecrash Army screenshots" tabindex="0">
-    <img src="/img/shots/gc-1.webp" srcset="/img/shots/gc-1-420.webp 420w, /img/shots/gc-1.webp 600w" sizes="(min-width:900px) 270px, 240px" alt="Pick the right gate to grow your army" width="600" height="1304" loading="lazy" decoding="async">
-    <img src="/img/shots/gc-2.webp" srcset="/img/shots/gc-2-420.webp 420w, /img/shots/gc-2.webp 600w" sizes="(min-width:900px) 270px, 240px" alt="Army facing a giant boss at the finish line" width="600" height="1304" loading="lazy" decoding="async">
-    <img src="/img/shots/gc-3.webp" srcset="/img/shots/gc-3-420.webp 420w, /img/shots/gc-3.webp 600w" sizes="(min-width:900px) 270px, 240px" alt="Beating the Storm Dragon at the finish line" width="600" height="1304" loading="lazy" decoding="async">
-    <img src="/img/shots/gc-4.webp" srcset="/img/shots/gc-4-420.webp 420w, /img/shots/gc-4.webp 600w" sizes="(min-width:900px) 270px, 240px" alt="Grab the power gates" width="600" height="1304" loading="lazy" decoding="async">
+<section class="shots sm reel" aria-labelledby="h-shots">
+  <div class="wrap"><h2 class="reel-h" id="h-shots">See what you do</h2></div>
+  <div class="strip wrap" role="region" aria-label="Gatecrash Army screens, scroll sideways" tabindex="0">
+    <figure><img src="/img/real/gc-gates.webp" alt="Gatecrash Army: a squad of 10 runs toward two gates marked plus 10 and plus 6" width="400" height="600" loading="lazy" decoding="async"><figcaption>Pick a gate. Your squad grows by the number on it.</figcaption></figure>
+    <figure><img src="/img/real/gc-crowd.webp" alt="Gatecrash Army: a squad of 42 shooting at a red enemy group of 9" width="400" height="600" loading="lazy" decoding="async"><figcaption>Enemies block the road, so your squad shoots as it runs.</figcaption></figure>
+    <figure><img src="/img/real/gc-boss.webp" alt="Gatecrash Army: a white dragon boss takes damage in front of the finish stairs" width="400" height="600" loading="lazy" decoding="async"><figcaption>A giant boss waits at the end of the level.</figcaption></figure>
+    <figure><img src="/img/real/gc-finish.webp" alt="Gatecrash Army: a squad crosses the finish line toward the colored bonus stairs" width="400" height="600" loading="lazy" decoding="async"><figcaption>What is left of your squad climbs the bonus stairs.</figcaption></figure>
   </div>
 </section>
 
