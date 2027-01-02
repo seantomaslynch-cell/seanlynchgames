@@ -21,7 +21,7 @@
     var n = d.createElement('a');
     n.className = 'dl-a';
     n.rel = 'noopener';
-    n.href = a.href.replace(/([?&]ct=)[\w-]+/, '$1site-bar').replace(/utm_medium%3D[\w-]+?(?=%26|$)/i, 'utm_medium%3Dbar');
+    n.href = a.href.replace(/([?&]ct=)[\w-]+/, '$1site-bar').replace(/utm_medium%3D[\w-]+(%26utm_campaign%3D[\w-]+)?/i, 'utm_medium%3Dbar%26utm_campaign%3Dsite-bar');
     n.textContent = mine.length === 1 ? (es ? 'Descargar' : 'Download') : /play\.google/.test(a.href) ? 'Google Play' : 'App Store';
     bar.appendChild(n);
   });
