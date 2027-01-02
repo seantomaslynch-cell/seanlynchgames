@@ -14,3 +14,13 @@
 .slg-bar nav.slg-nav a:hover{background:rgba(255,255,255,.1);color:#ffc21a}
 @media (max-width:420px){.slg-bar .slg-brand b{font-size:16px}.slg-bar nav.slg-nav a{padding:0 6px}}
 @media (max-width:389px){.slg-bar .slg-brand b{font-size:14px}.slg-bar nav.slg-nav a{padding:0 4px;font-size:14px}.slg-bar .slg-in{gap:6px}}
+
+/* large text: wrap instead of running off the screen */
+@media (max-width:899px){body{overflow-wrap:break-word}}
+.slg-bar .slg-in{flex-wrap:wrap}.slg-bar a.slg-brand{max-width:100%}.slg-bar .slg-brand b{white-space:normal;min-width:0}.slg-bar nav.slg-nav{flex:1 1 7em;flex-wrap:nowrap;min-width:0;justify-content:flex-end}
+.topbar,nav.pills{flex-wrap:wrap}.topbar .wordmark{flex:1 1 3em}nav.pills a{white-space:normal}
+body>header,header.top{flex-wrap:wrap}
+p a,li a,dd a,.what a,footer a,article h2{overflow-wrap:anywhere}
+article h2 .num{overflow-wrap:normal}.keyfacts .ico{width:auto;min-width:20px}
+body>header .brand{flex-wrap:wrap}body>header .brand b{overflow-wrap:anywhere}
+.sdk-table .sdk-row{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(7.5em,40%)),1fr))}

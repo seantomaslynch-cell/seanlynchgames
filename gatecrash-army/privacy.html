@@ -13,6 +13,19 @@
   .muted { color: #5a6781; font-size: 14px; }
   table { border-collapse: collapse; width: 100%; font-size: 15px; }
   td, th { border: 1px solid #d7dbe2; padding: 8px; text-align: left; vertical-align: top; }
+/* large text: wrap instead of running off the screen */
+  .tbl { container-type: inline-size; }
+  /* on a very narrow screen, or with very large text, each row becomes a card with the same headings */
+  @container (max-width: 19em) {
+    table, tbody, tr, td { display: block; }
+    tr:first-child { display: none; }
+    tr + tr + tr { margin-top: 12px; }
+    td + td { border-top: 0; }
+    td::before { display: block; font-weight: 700; }
+    td:nth-child(1)::before { content: "Service"; }
+    td:nth-child(2)::before { content: "What it does"; }
+    td:nth-child(3)::before { content: "Information it may process"; }
+  }
 </style>
 <link rel="stylesheet" href="/css/sitebar.css">
 </head>
@@ -27,7 +40,7 @@
 <p>The game has no accounts and no server of its own. Your progress (level, coins, upgrades, skins and settings) is saved on your device. On iPhone and iPad, if you are signed in to iCloud, the game can also keep a copy of your progress in your own iCloud account so it follows you to a new device; Apple handles that storage and we cannot see it, and nothing about it reaches any server of ours. You can turn this off in Settings. The game shows ads from the ad networks listed below. They may be personalized: on iPhone and iPad only if you tap Allow when the game asks to track you (and, in Europe, agree on the consent form), and on Android unless you decline consent where it is asked.</p>
 
 <h2>Information handled by third-party services</h2>
-<table>
+<div class="tbl"><table>
   <tr><th>Service</th><th>What it does</th><th>Information it may process</th></tr>
   <tr><td>Google AdMob</td><td>Shows ads, including optional reward videos, and chooses between the ad networks below. On iPhone and iPad the game asks your permission (Apple's App Tracking Transparency prompt) before any ad can be personalized; if you choose "Ask App Not to Track", or decline the consent form in Europe, ad requests are marked non-personalized. On Android ad requests are marked non-personalized only if consent is required and not given.</td><td>Device identifiers (including the advertising ID), IP address (used for approximate location and fraud prevention), device and app information, ad interaction data, diagnostics.</td></tr>
   <tr><td>Unity Ads</td><td>Ad network: may supply the ads shown in the game.</td><td>Device identifiers (including the advertising ID), IP address (used for approximate location and fraud prevention), device and app information, ad interaction data, diagnostics.</td></tr>
@@ -37,7 +50,7 @@
   <tr><td>RevenueCat, Apple App Store and Google Play</td><td>Processes in-app purchases and restores them.</td><td>Purchase history and an anonymous app user ID. Payment details are handled by Apple or Google, never by the game.</td></tr>
   <tr><td>GameAnalytics</td><td>Tells us how levels play (for example, which levels players fail most) so we can balance the game.</td><td>An anonymous ID, device model and OS version, and in-game events such as levels started and completed.</td></tr>
   <tr><td>Sentry (crash reports)</td><td>If the game crashes or hits an error, a report helps us fix it.</td><td>The error message and code location, device model and OS version, and the game version. No personal information.</td></tr>
-</table>
+</table></div>
 <p>We also use PostHog for the same kind of anonymous gameplay and purchase events (an anonymous ID, the game version and in-game events), so we can see what players enjoy. See <a href="https://posthog.com/privacy">PostHog's privacy policy</a>.</p>
 <p>None of this information is linked to your name. It is used to track you across other companies' apps and websites only if you allow it in the App Tracking Transparency prompt, and you can change that any time in your device's Settings, Privacy &amp; Security, Tracking. These providers have their own privacy policies: <a href="https://policies.google.com/privacy">Google</a>, <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a>, <a href="https://liftoff.ai/privacy-policy/">Liftoff</a>, <a href="https://legal.applovin.com/privacy/">AppLovin</a>, <a href="https://www.facebook.com/privacy/policy/">Meta</a>, <a href="https://www.revenuecat.com/privacy">RevenueCat</a> and <a href="https://www.gameanalytics.com/trust/privacy-notice">GameAnalytics</a>.</p>
 

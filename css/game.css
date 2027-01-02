@@ -336,3 +336,22 @@ html.ios .gg-dl .d-and,html.android .gg-dl .d-ios{display:none}
 
 /* very large text: let the download box and email links wrap instead of running off the screen */
 @media (max-width:899px){.dl-b{flex-wrap:wrap}.dl-t,.dl-b{min-width:0}.dlbox{overflow-wrap:anywhere}a[href^="mailto:"]{overflow-wrap:anywhere;min-width:0;max-width:100%}}
+
+/* large text: wrap instead of running off the screen */
+@media (max-width:480px){.title{margin-right:clamp(-15px,(84px - 1em)*10,0px)}}
+@media (max-width:899px){body{overflow-wrap:break-word}}
+.skip:not(:focus){transform:translateY(-100%)}
+.site-head{flex-wrap:wrap}.site-head nav{flex:1 1 7.5em;min-width:0;justify-content:flex-end}.brand{max-width:100%}
+.brand b{white-space:normal;min-width:0}
+.ft-logo span,.ft-social a span{min-width:0}.ft-logo,.ft-social a{max-width:100%}
+.site-foot a{max-width:100%}
+@media (max-width:759.98px){.ft-top{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(8em,40%)),1fr))}}
+@media (max-width:759.98px){.wrap>h1,.wrap>h2{margin-right:clamp(-15px,40px - 1em,0px)}}
+@media (max-width:639.98px){.dlbox{display:flex;flex-wrap:wrap}.dlbox>img{flex:none}.dl-t{flex:1 1 9em}.dl-b{flex:1 0 100%}}
+.getbar{flex-wrap:wrap}.getbar b{min-width:calc(8em - 76px)}.getbar .dl-a{max-width:100%}
+.band p{overflow-wrap:normal}
+.games a>*{min-width:0}.pgames li>*{min-width:0}
+.facts dd a,.plinks a,.dl a{overflow-wrap:anywhere;max-width:100%}
+.bars li>i{width:calc((100% - 4em)*var(--n))}.bars li>b{margin-left:calc((100% - 4em)*var(--n) + 8px)}
+.gg-h{flex-wrap:wrap;overflow-wrap:anywhere}.gg-h>span{flex:1 1 4em}
+@media (max-width:559.98px){.gcards a{flex-wrap:wrap}.gcards span{flex:1 1 9em;min-width:0}}

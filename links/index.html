@@ -122,6 +122,9 @@ a:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
 @supports (animation-timeline:view()){.ph{animation:phx linear both;animation-timeline:view();animation-range:entry 0% exit 85%}}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}html.js .rv{opacity:1;transform:none;transition:none}html.js .rv:not(.in-v) .ph img{transform:rotate(var(--rot,-3deg))}html.js .rv .ph img{transition:none}.st a,.soc a,.all,.vb,.fi,.tl{transition:none}.pill.rd{transition:none}}
+/* large text: wrap instead of running off the screen */
+@media (max-width:899px){body{overflow-wrap:break-word}}.vb,.vb>*{min-width:0}.lock{flex-wrap:wrap}.vc{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(6.5em,40%)),1fr))}
+@media (min-width:700px){.vc{grid-template-columns:repeat(4,1fr)}}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Sean Lynch Games | Free games", "url": "https://seanlynchgames.com/links/", "description": "Free mobile games by one indie developer: Gridiron GM, LifeLine, Hardwood GM and Gatecrash Army.", "isPartOf": {"@id": "https://seanlynchgames.com/#org"}}</script>
 <script src="/js/a.js" defer></script>
 </head><body>

@@ -349,6 +349,18 @@ html.ios .pk-b .d-and,html.android .pk-b .d-ios{display:none}
   .pk .qr{display:flex;align-items:center;gap:10px;margin:12px 0 0;aspect-ratio:auto;border-radius:0;background:none;overflow:visible;font-size:14px;color:#c3cad0}
   .pk .qr img{position:static;width:72px;height:72px;padding:5px;border-radius:8px;background:#fff}
 }
+/* large text: wrap instead of running off the screen */
+@media (max-width:480px){.title{margin-right:clamp(-15px,(84px - 1em)*10,0px)}}
+@media (max-width:899px){body{overflow-wrap:break-word}}
+.skip:not(:focus){transform:translateY(-100%)}
+.site-head{flex-wrap:wrap}.site-head nav{flex:1 1 7.5em;min-width:0;justify-content:flex-end}.brand{max-width:100%}
+.brand b{white-space:normal;min-width:0}
+.ft-logo span,.ft-social a span{min-width:0}.ft-logo,.ft-social a{max-width:100%}
+.site-foot a{max-width:100%}
+@media (max-width:759.98px){.ft-top{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(8em,40%)),1fr))}}
+#h-hw{text-wrap:wrap}
+.games a{grid-template-columns:56px minmax(0,1fr)}.games a>span{grid-template-columns:minmax(0,1fr);min-width:0}
+@media (max-width:520px){.matrix tr{display:flex;flex-wrap:wrap}.matrix tbody th{flex:1 0 100%;white-space:normal}}
 </style>
 
 </head>
@@ -451,7 +463,7 @@ html.ios .pk-b .d-and,html.android .pk-b .d-ios{display:none}
   <div class="wrap">
     <div class="copy">
       <div class="lockup"><img class="appicon" src="img/hardwood-gm-144.webp" alt="Hardwood GM app icon" width="64" height="64"><div class="eyebrow"><span class="num">02 / 05</span><span class="tag">Basketball management sim</span></div></div>
-      <h2 class="title" id="h-hw">Hardwood GM</h2>
+      <h2 class="title" id="h-hw">Hard<wbr>wood GM</h2>
       <p class="pitch">Draft, trade and sign your way to a basketball dynasty.</p>
       <div class="getrow">
         <div class="stores">
@@ -478,7 +490,7 @@ html.ios .pk-b .d-and,html.android .pk-b .d-ios{display:none}
   <div class="wrap">
     <div class="copy">
       <div class="lockup"><img class="appicon" src="img/gridiron-gm-144.webp" alt="Gridiron GM app icon" width="64" height="64"><div class="eyebrow"><span class="num">03 / 05</span><span class="tag">Football management sim</span></div></div>
-      <h2 class="title" id="h-gg">Gridiron GM</h2>
+      <h2 class="title" id="h-gg">Grid<wbr>iron GM</h2>
       <p class="pitch">Run a pro football team from the draft room to the title game.</p>
       <div class="getrow">
         <div class="stores">
@@ -505,7 +517,7 @@ html.ios .pk-b .d-and,html.android .pk-b .d-ios{display:none}
   <div class="wrap">
     <div class="copy">
       <div class="lockup"><img class="appicon" src="img/gatecrash-army-144.webp" alt="Gatecrash Army app icon" width="64" height="64"><div class="eyebrow"><span class="num">04 / 05</span><span class="tag">Action runner</span></div></div>
-      <h2 class="title" id="h-gc">Gatecrash Army</h2>
+      <h2 class="title" id="h-gc">Gate<wbr>crash Army</h2>
       <p class="pitch">Grow your army on the run and smash through every gate.</p>
       <div class="getrow">
         <div class="stores">
@@ -534,7 +546,7 @@ html.ios .pk-b .d-and,html.android .pk-b .d-ios{display:none}
   <div class="wrap">
     <div class="copy">
       <div class="lockup"><img class="appicon" src="img/diamondedge-144.webp" alt="DiamondEdge app icon" width="64" height="64"><div class="eyebrow"><span class="num">05 / 05</span><span class="tag">Sports analytics app</span></div></div>
-      <h2 class="title" id="h-de">DiamondEdge</h2>
+      <h2 class="title" id="h-de">Dia<wbr>mond<wbr>Edge</h2>
       <p class="pitch">Matchups, player trends and game breakdowns for the NFL, college football, NBA, WNBA and MLB, all in one app.</p>
       <div class="getrow">
         <div class="stores">
