@@ -26,7 +26,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://seanlynchgames.com/#org", "name": "Sean Lynch Games", "url": "https://seanlynchgames.com/", "logo": "https://seanlynchgames.com/img/logo-512.png", "email": "support@seanlynchgames.com", "sameAs": ["https://www.youtube.com/@SeanLynchGames", "https://www.instagram.com/naesofficial", "https://www.tiktok.com/@naesofficial", "https://discord.gg/RfzHaZznNZ", "https://apps.apple.com/developer/id6804358221", "https://play.google.com/store/apps/developer?id=Sean+T+Lynch"], "description": "One-person studio that makes free sports management games, a life simulator and action games for iPhone and Android.", "founder": {"@type": "Person", "@id": "https://seanlynchgames.com/about/#sean", "name": "Sean Lynch"}}, {"@type": "ItemList", "name": "Games and apps by Sean Lynch Games", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "MobileApplication", "name": "LifeLine", "url": "https://seanlynchgames.com/lifeline/", "operatingSystem": "iOS, Android", "applicationCategory": "GameApplication", "image": "https://seanlynchgames.com/img/lifeline.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "installUrl": ["https://apps.apple.com/app/id6806907577", "https://play.google.com/store/apps/details?id=com.lifelinesimulator.game"], "author": {"@id": "https://seanlynchgames.com/#org"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "MobileApplication", "name": "Hardwood GM", "url": "https://seanlynchgames.com/hardwood-gm/", "operatingSystem": "iOS, Android", "applicationCategory": "GameApplication", "image": "https://seanlynchgames.com/img/hardwood-gm.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "installUrl": ["https://apps.apple.com/app/id6807935019", "https://play.google.com/store/apps/details?id=com.hardwoodgm.app"], "author": {"@id": "https://seanlynchgames.com/#org"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "MobileApplication", "name": "Gridiron GM", "url": "https://seanlynchgames.com/gridiron-gm/", "operatingSystem": "iOS, Android", "applicationCategory": "GameApplication", "image": "https://seanlynchgames.com/img/gridiron-gm.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "installUrl": ["https://apps.apple.com/app/id6807910129", "https://play.google.com/store/apps/details?id=com.gridirongm.app"], "author": {"@id": "https://seanlynchgames.com/#org"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "MobileApplication", "name": "Gatecrash Army", "url": "https://seanlynchgames.com/gatecrash-army/", "operatingSystem": "iOS, Android", "applicationCategory": "GameApplication", "image": "https://seanlynchgames.com/img/gatecrash-army.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "installUrl": ["https://apps.apple.com/app/id6814354738", "https://play.google.com/store/apps/details?id=com.seanlynch.gatecrasharmy"], "author": {"@id": "https://seanlynchgames.com/#org"}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "MobileApplication", "name": "DiamondEdge", "url": "https://seanlynchgames.com/diamondedge/", "operatingSystem": "iOS, Android", "applicationCategory": "SportsApplication", "image": "https://seanlynchgames.com/img/diamondedge.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "installUrl": ["https://apps.apple.com/app/id6804599830", "https://play.google.com/store/apps/details?id=com.getdiamondedge.app"], "author": {"@id": "https://seanlynchgames.com/#org"}}}]}]}</script>
 <link rel="preload" href="/fonts/hanken-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/img/scenes/t-ll.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="preload" href="/img/play/home-hardwood-gm.webp" as="image" type="image/webp" fetchpriority="high">
 <style>
 @font-face{font-family:"Archivo";font-style:normal;font-weight:400 900;font-stretch:62% 125%;font-display:swap;src:url(/fonts/archivo-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
 @font-face{font-family:"Archivo";font-style:normal;font-weight:400 900;font-stretch:62% 125%;font-display:swap;src:url(/fonts/archivo-latin.woff2) format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
@@ -315,6 +315,36 @@ html.ios .stores .store[href*="play.google.com"],html.ios .bar .store[href*="pla
 
 /* very large text: let email links wrap instead of running off the screen */
 @media (max-width:899px){a[href^="mailto:"]{overflow-wrap:anywhere;min-width:0;max-width:100%}}
+
+/* same width as the headline font, so nothing jumps when it arrives */
+@font-face{font-family:"Archivo Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Roboto Bold"),local("Roboto-Bold"),local("Roboto");size-adjust:66%}
+/* what do you want to do: three doors, each with a real moment from the game */
+.pk{background:#0c0f12;color:#f1f3f2;padding:clamp(20px,4vw,56px) 0 clamp(28px,4vw,56px)}
+.pk h1{margin:0 0 8px;font-family:"Archivo","Archivo Stand-in","Arial Narrow",Impact,sans-serif;font-variation-settings:"wdth" 62;font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:clamp(36px,6.4vw,84px);line-height:.92;text-wrap:balance}
+.pk h1 em{font-style:normal;color:#ffc21a}
+.pk-l{margin:0 0 20px;max-width:56ch;color:#c3cad0}
+.pk ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.pk li{position:relative;display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;align-items:center;padding:10px;border-radius:18px;background:#161b20;box-shadow:inset 0 0 0 2px var(--k)}
+.pk figure{position:relative;margin:0;border-radius:12px;overflow:hidden;aspect-ratio:4/5;background:#0b0d10}
+.pk figure img,.pk figure video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.pk h2{margin:0 0 2px;font-size:clamp(20px,2.2vw,28px);line-height:1.15}
+.pk p{margin:0 0 10px;font-size:16px;line-height:1.35;color:#c3cad0}
+.pk p a{color:#f1f3f2}
+.pk-b{display:flex;flex-wrap:wrap;gap:8px}
+.pk-b a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border-radius:999px;background:#ffc21a;color:#101418;font-weight:800;font-size:16px;text-decoration:none}
+.pk-b a:hover{text-decoration:underline}.pk a:focus-visible,.pk button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+html.ios .pk-b .d-and,html.android .pk-b .d-ios{display:none}
+.pk-p{position:absolute;right:4px;bottom:4px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(11,13,16,.82);color:#fff;display:grid;place-items:center;cursor:pointer}
+.pk-p[hidden]{display:none}.pk-p svg{fill:currentColor}.pk-p .b,.pk-p[aria-pressed=true] .a{display:none}.pk-p[aria-pressed=true] .b{display:block}
+.pk li:nth-child(3) figure img{object-position:50% 74%}
+.pk .qr{display:none}
+@media (min-width:900px){
+  .pk ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .pk li{grid-template-columns:minmax(0,1fr);align-content:start;padding:14px}
+  .pk figure{aspect-ratio:4/3.4}
+  .pk .qr{display:flex;align-items:center;gap:10px;margin:12px 0 0;aspect-ratio:auto;border-radius:0;background:none;overflow:visible;font-size:14px;color:#c3cad0}
+  .pk .qr img{position:static;width:72px;height:72px;padding:5px;border-radius:8px;background:#fff}
+}
 </style>
 
 </head>
@@ -339,6 +369,30 @@ html.ios .stores .store[href*="play.google.com"],html.ios .bar .store[href*="pla
 
 <main id="main" tabindex="-1">
 <!-- HERO: LIFELINE -->
+<section class="pk" id="pick" aria-labelledby="h-pick">
+  <div class="wrap">
+    <h1 id="h-pick">What do you want <em>to do?</em></h1>
+    <p class="pk-l">Free games for iPhone and Android, made by one developer.</p>
+    <ul>
+      <li style="--k:#e9791a">
+        <figure><img src="/img/play/home-hardwood-gm.webp" alt="A live game in Hardwood GM with the score and the court" width="360" height="778" decoding="async" fetchpriority="high"><button class="pk-p" type="button" hidden aria-pressed="false" aria-label="Play Hardwood GM gameplay, no sound" data-v="/img/clips/hardwood-gm.mp4"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="a" d="M7 4.5v15l12-7.5z"/><path class="b" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button></figure>
+        <div><h2>Run a team</h2><p>Draft, trade and chase titles in <a href="/hardwood-gm/">Hardwood GM</a>. Prefer football? <a href="/gridiron-gm/">Gridiron GM</a>.</p><div class="pk-b"><a class="d-ios" href="https://apps.apple.com/app/apple-store/id6807935019?pt=129118166&amp;ct=site&amp;mt=8" aria-label="Get Hardwood GM on the App Store">App Store</a><a class="d-and" href="https://play.google.com/store/apps/details?id=com.hardwoodgm.app&amp;referrer=utm_source%3Dseanlynchgames%26utm_medium%3Dsite%26utm_campaign%3Dhardwood-gm" aria-label="Get Hardwood GM on Google Play">Google Play</a></div>
+        <figure class="qr"><img src="/img/qr/hardwood-gm.svg" alt="QR code to get Hardwood GM on your phone" width="72" height="72" loading="lazy" decoding="async"><figcaption>Scan with your phone</figcaption></figure></div>
+      </li>
+      <li style="--k:#5b8cff">
+        <figure><img src="/img/play/home-gatecrash-army.webp" alt="A squad running toward gates in Gatecrash Army" width="360" height="778" decoding="async"><button class="pk-p" type="button" hidden aria-pressed="false" aria-label="Play Gatecrash Army gameplay, no sound" data-v="/img/clips/gatecrash-army.mp4"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="a" d="M7 4.5v15l12-7.5z"/><path class="b" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button></figure>
+        <div><h2>Grow an army</h2><p>Pick gates, grow your squad and beat the boss in <a href="/gatecrash-army/">Gatecrash Army</a>.</p><div class="pk-b"><a class="d-ios" href="https://apps.apple.com/app/apple-store/id6814354738?pt=129118166&amp;ct=site&amp;mt=8" aria-label="Get Gatecrash Army on the App Store">App Store</a><a class="d-and" href="https://play.google.com/store/apps/details?id=com.seanlynch.gatecrasharmy&amp;referrer=utm_source%3Dseanlynchgames%26utm_medium%3Dsite%26utm_campaign%3Dgatecrash-army" aria-label="Get Gatecrash Army on Google Play">Google Play</a></div>
+        <figure class="qr"><img src="/img/qr/gatecrash-army.svg" alt="QR code to get Gatecrash Army on your phone" width="72" height="72" loading="lazy" decoding="async"><figcaption>Scan with your phone</figcaption></figure></div>
+      </li>
+      <li style="--k:#35c48d">
+        <figure><img src="/img/play/home-lifeline.webp" alt="A life in progress in LifeLine" width="360" height="778" decoding="async"><button class="pk-p" type="button" hidden aria-pressed="false" aria-label="Play LifeLine gameplay, no sound" data-v="/img/clips/lifeline.mp4"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="a" d="M7 4.5v15l12-7.5z"/><path class="b" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button></figure>
+        <div><h2>Live another life</h2><p>One birthday at a time, every choice is yours in <a href="/lifeline/">LifeLine</a>.</p><div class="pk-b"><a class="d-ios" href="https://apps.apple.com/app/apple-store/id6806907577?pt=129118166&amp;ct=site&amp;mt=8" aria-label="Get LifeLine on the App Store">App Store</a><a class="d-and" href="https://play.google.com/store/apps/details?id=com.lifelinesimulator.game&amp;referrer=utm_source%3Dseanlynchgames%26utm_medium%3Dsite%26utm_campaign%3Dlifeline" aria-label="Get LifeLine on Google Play">Google Play</a></div>
+        <figure class="qr"><img src="/img/qr/lifeline.svg" alt="QR code to get LifeLine on your phone" width="72" height="72" loading="lazy" decoding="async"><figcaption>Scan with your phone</figcaption></figure></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
 <section class="chapter hero ch-ll" id="lifeline" data-game="LifeLine" aria-labelledby="h-ll">
   <svg class="motif" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
     <defs>
@@ -352,8 +406,8 @@ html.ios .stores .store[href*="play.google.com"],html.ios .bar .store[href*="pla
   <div class="wrap">
     <div class="copy">
       <div class="lockup"><img class="appicon" src="img/lifeline-144.webp" alt="LifeLine app icon" width="64" height="64"><div class="eyebrow"><span class="num">01 / 05</span><span class="tag">Life sim</span></div></div>
-      <h1 class="title" id="h-ll">One life. Every choice is yours.</h1>
-      <p class="pitch">LifeLine is a life simulator. Live a whole life, make the choices that shape it, and see where it takes you. Then meet the rest of the lineup.</p>
+      <h2 class="title" id="h-ll">One life. Every choice is yours.</h2>
+      <p class="pitch">LifeLine is a life simulator. Live a whole life, make the choices that shape it, and see where it takes you.</p>
       <div class="getrow">
         <div class="stores">
           <a class="store" href="https://apps.apple.com/app/apple-store/id6806907577?pt=129118166&amp;ct=site&amp;mt=8" aria-label="Download LifeLine on the App Store"><img src="/img/badges/app-store.svg" alt="Download on the App Store" width="144" height="48"></a>
@@ -365,7 +419,7 @@ html.ios .stores .store[href*="play.google.com"],html.ios .bar .store[href*="pla
       <a class="more" href="/lifeline/">More about LifeLine</a>
     </div>
     <div class="stage">
-      <figure class="scene"><img src="img/scenes/t-ll.webp" alt="LifeLine on a phone: a character profile with life stats, a choice of actions and the Age button." decoding="async" fetchpriority="high" width="536" height="996"></figure>
+      <figure class="scene"><img src="img/scenes/t-ll.webp" alt="LifeLine on a phone: a character profile with life stats, a choice of actions and the Age button." decoding="async" loading="lazy" width="536" height="996"></figure>
     </div>
   </div>
 </section>
@@ -730,5 +784,11 @@ html.ios .stores .store[href*="play.google.com"],html.ios .bar .store[href*="pla
 })();
 </script>
 <script src="/js/a.js" defer></script>
+<script>
+/* gameplay in the three doors plays only when asked */
+[].forEach.call(document.querySelectorAll('.pk-p'),function(b){var v;b.hidden=false;b.addEventListener('click',function(){
+  if(!v){v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.src=b.dataset.v;b.parentNode.insertBefore(v,b);['play','pause'].forEach(function(e){v.addEventListener(e,function(){b.setAttribute('aria-pressed',v.paused?'false':'true')})})}
+  if(v.paused){[].forEach.call(document.querySelectorAll('.pk video'),function(o){if(o!==v)o.pause()});var p=v.play();if(p&&p.catch)p.catch(function(){v.remove();v=null})}else v.pause()})});
+</script>
 </body>
 </html>
